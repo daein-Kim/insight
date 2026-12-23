@@ -1,9 +1,882 @@
 {
-  "updated_at": "2026-12-22T02:27:43.496725+00:00",
+  "updated_at": "2026-12-23T00:51:16.909173+00:00",
   "total": 240,
   "articles": [
     {
-      "id": "7117947975536247180",
+      "id": "3566896697730553489",
+      "title": "[밤 사이 해외뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤스로픽 AI의 섬뜩한 가능성",
+      "url": "https://www.hankyung.com/article/202612236915i",
+      "source": "한국경제_경제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-23T00:17:48+00:00"
+    },
+    {
+      "id": "4274065267926292207",
+      "title": "\"디자인 낯선데\" 초반 물음표 지웠다…'네모난 전기차' 돌풍",
+      "url": "https://www.hankyung.com/article/202612236873g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-23T00:16:28+00:00"
+    },
+    {
+      "id": "1070984039802437995",
+      "title": "\"여기서만 팝니다\"…이디야, 국립중앙박물관 특화 디저트",
+      "url": "https://www.hankyung.com/article/202612236865g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-23T00:15:24+00:00"
+    },
+    {
+      "id": "6279714352387678445",
+      "title": "'젠슨 황 리스크'에 엔비디아 신용등급 강등…주가 4.6% 급락",
+      "url": "https://www.hankyung.com/article/202612236963i",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-23T00:10:15+00:00"
+    },
+    {
+      "id": "4825662690174635531",
+      "title": "AI가 AI 만드는 시대…앤스로픽도 '폭주하는 AI' 못 잡는다",
+      "url": "https://www.hankyung.com/article/202612236748i",
+      "source": "한국경제_국제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-23T00:07:33+00:00"
+    },
+    {
+      "id": "5189320130835521324",
+      "title": "상미당홀딩스, 서울 환경공무관에 호빵 3만1800개 전달",
+      "url": "https://www.hankyung.com/article/202612236939i",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-23T00:05:43+00:00"
+    },
+    {
+      "id": "4570822154644335105",
+      "title": "HSAD, AI 경영시스템 국제인증 획득…종합광고사 최초",
+      "url": "https://www.hankyung.com/article/202612236937i",
+      "source": "한국경제_경제",
+      "topics": [
+        "AI",
+        "컨설팅"
+      ],
+      "date": "2026-12-23T00:03:52+00:00"
+    },
+    {
+      "id": "3640678641877700304",
+      "title": "\"지드래곤 굿즈가 매출 절반\"…인천공항까지 접수 예고",
+      "url": "https://www.hankyung.com/article/202612236821g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T23:47:43+00:00"
+    },
+    {
+      "id": "4890206346531321276",
+      "title": "내년 상장 추진하는 오픈AI…투심 악화·실적 부진 이중고",
+      "url": "https://www.hankyung.com/article/202612236837i",
+      "source": "한국경제_경제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T23:40:40+00:00"
+    },
+    {
+      "id": "2848317921729195873",
+      "title": "물가지표 발표 앞둔 美증시 숨 고르기…\"1월 금리 인상 가능성 85% 전망\"",
+      "url": "https://www.hankyung.com/article/202612236802i",
+      "source": "한국경제_국제",
+      "topics": [
+        "금융(국내)"
+      ],
+      "date": "2026-12-22T23:40:26+00:00"
+    },
+    {
+      "id": "7290309075375164060",
+      "title": "맛집 후기에 링크만 달았더니…쏠쏠한 부수익 챙긴다",
+      "url": "https://www.hankyung.com/article/202612236796g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T23:40:24+00:00"
+    },
+    {
+      "id": "8987264520383622817",
+      "title": "사우디 석유시설까지 타격한 후티…국제유가 3%대 급등",
+      "url": "https://www.hankyung.com/article/202612236814i",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T23:33:15+00:00"
+    },
+    {
+      "id": "1589990664081163251",
+      "title": "스페이스X, 스타십 1·2단 첫 동시 회수…'완전 재사용' 길 텄다",
+      "url": "https://www.hankyung.com/article/202612236764i",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T23:17:07+00:00"
+    },
+    {
+      "id": "5414812940830170081",
+      "title": "양파 1000원어치 사면 농가는 220원…780원은 유통비용",
+      "url": "https://www.hankyung.com/article/202612236671g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T23:11:40+00:00"
+    },
+    {
+      "id": "7412657693533216172",
+      "title": "삼전닉스는 파랗게 질렸는데…산타가 유독 후했던 '이곳' [분석+]",
+      "url": "https://www.hankyung.com/article/2026122258486",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T23:00:13+00:00"
+    },
+    {
+      "id": "7682045858645376112",
+      "title": "밥상 위 맞수였는데…참치캔 밖으로 나오자 엇갈린 성적표 [권용훈의 트렌드워치]",
+      "url": "https://www.hankyung.com/article/202612187982i",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T23:00:08+00:00"
+    },
+    {
+      "id": "967280906139473897",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI",
+      "topics": [
+        "AI",
+        "IT",
+        "개인정보보호"
+      ],
+      "date": "2026-12-22T22:54:35+00:00"
+    },
+    {
+      "id": "7508597900507781988",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "source": "Dark Reading",
+      "topics": [
+        "정보보안"
+      ],
+      "date": "2026-12-22T22:27:55+00:00"
+    },
+    {
+      "id": "5076974135331630974",
+      "title": "하루 평균 400억씩 불었다…이재용의 주식 재산 얼마길래",
+      "url": "https://www.hankyung.com/article/202612236622H",
+      "source": "한국경제_경제",
+      "topics": [
+        "금융(국내)"
+      ],
+      "date": "2026-12-22T22:18:02+00:00"
+    },
+    {
+      "id": "2303063876060196695",
+      "title": "\"우주선도 비행기처럼 탈 수 있을까\"…머스크, 새 역사 썼다",
+      "url": "https://www.hankyung.com/article/2026122366237",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T22:14:32+00:00"
+    },
+    {
+      "id": "561016435223466905",
+      "title": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
+      "url": "https://www.hankyung.com/article/202612225850i",
+      "source": "한국경제_경제",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-22T22:00:04+00:00"
+    },
+    {
+      "id": "5508838335295875157",
+      "title": "상품 설명 60만개 뜯어고쳤다…까다로운 '손님' 등장에 술렁",
+      "url": "https://www.hankyung.com/article/2026122261771",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T22:00:02+00:00"
+    },
+    {
+      "id": "4717690561315060700",
+      "title": "'우리가 몰랐던 AI가 따로 있었다?'…빅테크의 복잡한 속내",
+      "url": "https://www.hankyung.com/article/202612236542i",
+      "source": "한국경제_국제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T22:00:02+00:00"
+    },
+    {
+      "id": "1604997238594094577",
+      "title": "\"2년 만에 해냈다\"…부산서 키운 연어, 동네 슈퍼에 풀린다 [프라이스&]",
+      "url": "https://www.hankyung.com/article/202612213726i",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T21:00:07+00:00"
+    },
+    {
+      "id": "4229476624792368341",
+      "title": "\"1300만원짜리 반지 사려다 포기\"…주가 급락에 달라진 연말",
+      "url": "https://www.hankyung.com/article/202612225533i",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T21:00:05+00:00"
+    },
+    {
+      "id": "6036435241922191241",
+      "title": "종이 쓰더니…'친환경' 외치던 컬리, 다시 비닐 꺼낸 까닭 [트렌드+]",
+      "url": "https://www.hankyung.com/article/202612225721g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T21:00:01+00:00"
+    },
+    {
+      "id": "8876836322167968104",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "topics": [
+        "AI",
+        "IT"
+      ],
+      "date": "2026-12-22T19:43:10+00:00"
+    },
+    {
+      "id": "4735945049711381994",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "source": "Dark Reading",
+      "topics": [
+        "AI",
+        "IT"
+      ],
+      "date": "2026-12-22T19:22:06+00:00"
+    },
+    {
+      "id": "7133376606698359212",
+      "title": "젠슨 황 \"내가 버스에 치인다면\"…복귀 후 꺼낸 승계 구상",
+      "url": "https://www.hankyung.com/article/202612236546i",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T18:51:09+00:00"
+    },
+    {
+      "id": "835658945520021539",
+      "title": "日 1인당 GDP, 3년만에 韓추월",
+      "url": "https://www.hankyung.com/article/2026122365241",
+      "source": "한국경제_국제",
+      "topics": [
+        "금융(국제)"
+      ],
+      "date": "2026-12-22T16:49:35+00:00"
+    },
+    {
+      "id": "4676004799045473074",
+      "title": "[포토] 더 밝아진 초대형 OLED 패널…LG디스플레이, CES서 공개",
+      "url": "https://www.hankyung.com/article/2026122261561",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T16:13:10+00:00"
+    },
+    {
+      "id": "1364819365036953557",
+      "title": "\"위험한 AI출시 막아야\"…빅테크가 먼저 AI규제 요구하고 나섰다",
+      "url": "https://www.hankyung.com/article/202612226504i",
+      "source": "한국경제_경제",
+      "topics": [
+        "AI",
+        "정부정책"
+      ],
+      "date": "2026-12-22T15:24:37+00:00"
+    },
+    {
+      "id": "8606516093483239398",
+      "title": "미국 의회, AI칩 중국 수출 통제 강화…산타랠리 조기 종료 우려[박신영의 개장전 요것만]",
+      "url": "https://www.hankyung.com/article/202612236515i",
+      "source": "한국경제_경제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T15:18:11+00:00"
+    },
+    {
+      "id": "231872378997867987",
+      "title": "해빙 타고 떠내려온 북극곰 2마리…아이슬란드서 발견돼 '사살'",
+      "url": "https://www.hankyung.com/article/2026122264947",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T14:35:21+00:00"
+    },
+    {
+      "id": "6628619353695582087",
+      "title": "AI '대해킹시대' 열렸다…두 달 새 공격 11배, 보안업체도 한계",
+      "url": "https://www.hankyung.com/article/202612226466i",
+      "source": "한국경제_경제",
+      "topics": [
+        "AI",
+        "정보보안"
+      ],
+      "date": "2026-12-22T13:40:45+00:00"
+    },
+    {
+      "id": "2629541666511065768",
+      "title": "한 해 교사 197명이 성비위로 면직…日 교단의 충격적 실태",
+      "url": "https://www.hankyung.com/article/2026122264657",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T13:28:55+00:00"
+    },
+    {
+      "id": "4045060008079035060",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "topics": [
+        "AI",
+        "IT"
+      ],
+      "date": "2026-12-22T13:27:18+00:00"
+    },
+    {
+      "id": "817270960146098470",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source": "MIT Tech Review",
+      "topics": [
+        "AI",
+        "IT"
+      ],
+      "date": "2026-12-22T13:10:00+00:00"
+    },
+    {
+      "id": "1704525210877063092",
+      "title": "\"가장 뛰어난 예술품\"…2400년 전 초대형 모자이크 나왔다",
+      "url": "https://www.hankyung.com/article/2026122263917",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T12:57:43+00:00"
+    },
+    {
+      "id": "3741132071731280041",
+      "title": "美 반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
+      "url": "https://www.hankyung.com/article/202612226420i",
+      "source": "한국경제_경제",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-22T12:47:19+00:00"
+    },
+    {
+      "id": "3142088465926901169",
+      "title": "아내 약물 먹인 뒤 '초대남' 불러 성폭행…英 남편 종신형",
+      "url": "https://www.hankyung.com/article/2026122264377",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T12:35:36+00:00"
+    },
+    {
+      "id": "5100960589513877727",
+      "title": "\"붐은 온다\"더니 진짜 터졌네…폐점 직전 매장까지 살렸다 [트렌드+]",
+      "url": "https://www.hankyung.com/article/202612224968g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T12:03:27+00:00"
+    },
+    {
+      "id": "7063078937218590168",
+      "title": "외부 작업 나간 '교도소 수감자' 3인…불난 집 뛰어들어 가족 구했다",
+      "url": "https://www.hankyung.com/article/2026122264287",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T11:38:28+00:00"
+    },
+    {
+      "id": "5960235168987173937",
+      "title": "\"포르쉐까지 제쳤다\"…중국이 만든 2억짜리 전기車 정체",
+      "url": "https://www.hankyung.com/article/2026122263897",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T11:03:58+00:00"
+    },
+    {
+      "id": "6127531174673231059",
+      "title": "아들도 딸도 사위도 싫다는데…회장이 꺼낸 '마지막 카드' [트러스트의 가족기업 컨설팅]",
+      "url": "https://www.hankyung.com/article/202612212302i",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T11:00:04+00:00"
+    },
+    {
+      "id": "2757386600035634276",
+      "title": "엔비디아 빈자리 노리는 인텔…中서 27조원 AI칩 주문 기대",
+      "url": "https://www.hankyung.com/article/202612226355i",
+      "source": "한국경제_경제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T10:46:45+00:00"
+    },
+    {
+      "id": "8264348770083851256",
+      "title": "말기암 환자도 '연명의료' 중단",
+      "url": "https://www.hankyung.com/article/2026122263801",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:45:55+00:00"
+    },
+    {
+      "id": "4646508768527327131",
+      "title": "딸기 한 팩 1만원이면 싸다고?…'크리스마스 장보기 무섭네'",
+      "url": "https://www.hankyung.com/article/2026122263747",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:43:22+00:00"
+    },
+    {
+      "id": "1776914861347978338",
+      "title": "75일 만에 탈출…태국 무인도서 240명 인신매매 피해자 발견",
+      "url": "https://www.hankyung.com/article/2026122263757",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:42:05+00:00"
+    },
+    {
+      "id": "2471401128119628251",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge AI",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-22T10:41:22+00:00"
+    },
+    {
+      "id": "7182323063344708596",
+      "title": "환자가 의식 있을때 스스로 연명의료 중단 결정",
+      "url": "https://www.hankyung.com/article/2026122263721",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:37:24+00:00"
+    },
+    {
+      "id": "7469826966051935254",
+      "title": "집안 서랍 뒤지는 여고생들…10년 전 아이폰이 뜨는 이유",
+      "url": "https://www.hankyung.com/article/2026122263607",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:30:09+00:00"
+    },
+    {
+      "id": "7466886048339875263",
+      "title": "숨만 쉬어도 하루 126억씩 사라진다…한전의 '아찔한 현실'",
+      "url": "https://www.hankyung.com/article/202612226256H",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:30:01+00:00"
+    },
+    {
+      "id": "2910889516414880597",
+      "title": "\"야근하다가 춤도 춰봤다\"…2030女 열광한 아이돌의 비밀 [박수빈의 요즘것들]",
+      "url": "https://www.hankyung.com/article/202612225227H",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:30:01+00:00"
+    },
+    {
+      "id": "8039442554915593562",
+      "title": "박민우 현대차그룹 사장 \"플레오스 커넥트 시작에 불과…혁신 속도 높일 것\"",
+      "url": "https://www.hankyung.com/article/202612226347g",
+      "source": "한국경제_경제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T10:27:28+00:00"
+    },
+    {
+      "id": "7749928968209519179",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Tech Review",
+      "topics": [
+        "AI",
+        "IT"
+      ],
+      "date": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "id": "912156606699313356",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "source": "MIT Tech Review",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "id": "4901739725647794378",
+      "title": "SK바이오팜, 방사성 항암제 첫 임상 투약",
+      "url": "https://www.hankyung.com/article/2026122261641",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T09:21:45+00:00"
+    },
+    {
+      "id": "4751168620008635832",
+      "title": "메타바이오 소액주주 '경영권 캐스팅보트' 쥐나",
+      "url": "https://www.hankyung.com/article/2026122261621",
+      "source": "한국경제_IT",
+      "topics": [
+        "컨설팅"
+      ],
+      "date": "2026-12-22T09:21:09+00:00"
+    },
+    {
+      "id": "4641279583660796184",
+      "title": "셀트리온, 4중 작용 비만약 내달 美 FDA에 임상 신청",
+      "url": "https://www.hankyung.com/article/2026122261581",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T09:20:36+00:00"
+    },
+    {
+      "id": "2349170623868170041",
+      "title": "다안바이오, 항암 신약 2종 국가신약개발사업 선정",
+      "url": "https://www.hankyung.com/article/202612226296i",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T09:08:28+00:00"
+    },
+    {
+      "id": "9023102632986214074",
+      "title": "노안도 안약으로 개선…대웅제약 '니어에이드' 식약처 허가",
+      "url": "https://www.hankyung.com/article/202612226280i",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T09:04:35+00:00"
+    },
+    {
+      "id": "8841363079659261713",
+      "title": "점입가경 AI…시 쓰고 가상결혼식 열고 딸도 만들어",
+      "url": "https://www.hankyung.com/article/2026122261721",
+      "source": "한국경제_IT",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T09:04:29+00:00"
+    },
+    {
+      "id": "8469234422247223585",
+      "title": "디스코장서 춤 안 췄다고?…직원들 인사이동 시킨 日 시장",
+      "url": "https://www.hankyung.com/article/2026122262657",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T09:03:55+00:00"
+    },
+    {
+      "id": "2775412155888256431",
+      "title": "달력이 100만원 훌쩍?…어른들 홀린 크리스마스 선물 정체",
+      "url": "https://www.hankyung.com/article/202612225298i",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T09:00:02+00:00"
+    },
+    {
+      "id": "8770101892678939339",
+      "title": "흔들리는 명품 제국 케링…구찌·발렌티노까지 줄줄이 부진",
+      "url": "https://www.hankyung.com/article/2026122261951",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T08:45:30+00:00"
+    },
+    {
+      "id": "7437882656706516644",
+      "title": "美 '반도체 中수출 통제법' 통과에…中 강력 반발",
+      "url": "https://www.hankyung.com/article/2026122261541",
+      "source": "한국경제_국제",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-22T08:40:14+00:00"
+    },
+    {
+      "id": "8758573886924261820",
+      "title": "Fed '금리 점도표' 놓고 불붙은 존폐 논쟁",
+      "url": "https://www.hankyung.com/article/2026122261241",
+      "source": "한국경제_국제",
+      "topics": [
+        "금융(국내)",
+        "금융(국제)"
+      ],
+      "date": "2026-12-22T08:36:00+00:00"
+    },
+    {
+      "id": "4412078027515991884",
+      "title": "중국 AI 키우던 실세의 몰락…상장 중단에 주가 급락까지",
+      "url": "https://www.hankyung.com/article/2026122261271",
+      "source": "한국경제_국제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T08:35:00+00:00"
+    },
+    {
+      "id": "6392131368009154730",
+      "title": "'산타'된 머스크, 주식 선물 준다",
+      "url": "https://www.hankyung.com/article/2026122261281",
+      "source": "한국경제_국제",
+      "topics": [
+        "금융(국내)"
+      ],
+      "date": "2026-12-22T08:34:27+00:00"
+    },
+    {
+      "id": "4524948946768934243",
+      "title": "한때 14% 급락했는데…외국인이 23조 쓸어담은 '이 나라'",
+      "url": "https://www.hankyung.com/article/2026122261261",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T08:34:17+00:00"
+    },
+    {
+      "id": "4383573975890348248",
+      "title": "日, 33년만에 은행·증권 영업 규제 푼다",
+      "url": "https://www.hankyung.com/article/2026122261291",
+      "source": "한국경제_국제",
+      "topics": [
+        "금융(국내)",
+        "정부정책"
+      ],
+      "date": "2026-12-22T08:33:38+00:00"
+    },
+    {
+      "id": "3334903637998793756",
+      "title": "[포토] 中 하얼빈 얼음왕국",
+      "url": "https://www.hankyung.com/article/2026122261251",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T08:33:08+00:00"
+    },
+    {
+      "id": "676703508553377628",
+      "title": "빨래 개던 LG로봇의 '깜짝' 근황…미국 공장에 '출근'한다",
+      "url": "https://www.hankyung.com/article/2026122260771",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T08:30:22+00:00"
+    },
+    {
+      "id": "3214152545047852246",
+      "title": "피클 견제하던 KT·LGU+, 한달 만에 손잡았다",
+      "url": "https://www.hankyung.com/article/2026122260761",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T08:29:15+00:00"
+    },
+    {
+      "id": "2573755954161042182",
+      "title": "'모두의 AI' 출시 1주일…SK·카카오 웃었다",
+      "url": "https://www.hankyung.com/article/2026122260791",
+      "source": "한국경제_IT",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T08:28:20+00:00"
+    },
+    {
+      "id": "7913837991429657829",
+      "title": "美 의회 만장일치로 中 반도체 옥죄기…고개 드는 현실론 [이상은의 워싱턴나우]",
+      "url": "https://www.hankyung.com/article/202612226009i",
+      "source": "한국경제_국제",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-22T08:07:21+00:00"
+    },
+    {
+      "id": "55805165723741368",
+      "title": "美 의회 만장일치로 반도체 수출통제 강화 의결했지만…고개드는 '현실론' [워싱턴나우+]",
+      "url": "https://www.hankyung.com/article/202612225918i",
+      "source": "한국경제_국제",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-22T08:05:33+00:00"
+    },
+    {
+      "id": "2199369303497042012",
+      "title": "넥슨코리아, 강대현·이승면 공동대표 체제로…개발·재무 투톱 구축",
+      "url": "https://www.hankyung.com/article/202612225846i",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T07:27:50+00:00"
+    },
+    {
+      "id": "303214512808050003",
+      "title": "엔비디아 약점 파고든 인텔... 중국서 26조원 AI 칩 구매 약정 확보",
+      "url": "https://www.hankyung.com/article/2026122258321",
+      "source": "한국경제_국제",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T07:16:48+00:00"
+    },
+    {
+      "id": "388602860315216513",
+      "title": "日정부가 지켜낸 반도체 소재기업 JSR…110억달러 매각의 역설",
+      "url": "https://www.hankyung.com/article/202612225253i",
+      "source": "한국경제_국제",
+      "topics": [
+        "IT",
+        "정부정책"
+      ],
+      "date": "2026-12-22T07:12:12+00:00"
+    },
+    {
+      "id": "8034323100362529792",
+      "title": "美 Fed 소통 방식 대수술 임박…불붙는 점도표 존폐 논쟁",
+      "url": "https://www.hankyung.com/article/202612225432i",
+      "source": "한국경제_국제",
+      "topics": [
+        "금융(국제)"
+      ],
+      "date": "2026-12-22T06:50:10+00:00"
+    },
+    {
+      "id": "4090828870378153083",
+      "title": "하루 5억6000만건 쏟아진다…中 2000억번째 택배는 뭐길래",
+      "url": "https://www.hankyung.com/article/2026122256327",
+      "source": "한국경제_국제",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T06:25:06+00:00"
+    },
+    {
+      "id": "5597200562433998092",
+      "title": "'인간한테 비밀이야' 듣자마자 배신한 AI…이유 알고 보니 [이슈+]",
+      "url": "https://www.hankyung.com/article/202612225217g",
+      "source": "한국경제_IT",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-22T04:44:25+00:00"
+    },
+    {
+      "id": "1759980110467823084",
+      "title": "파미셀, 만성콩팥병 줄기세포치료제 환자 30명에 투여 추진",
+      "url": "https://www.hankyung.com/article/202612225264i",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T04:40:47+00:00"
+    },
+    {
+      "id": "4198017535817252528",
+      "title": "여행사 최대 실적 쓴 '이 사람'…잡코리아 '인재 매칭' 이끈다",
+      "url": "https://www.hankyung.com/article/202612225207g",
+      "source": "한국경제_IT",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-22T04:06:38+00:00"
+    },
+    {
+      "id": "8101988894410342983",
       "title": "셀트리온 \"4중작용 비만 신약 후보 'CT-G32' 독성시험 완료 … 1월 美 IND 제출\"",
       "url": "https://www.hankyung.com/article/202612225014i",
       "source": "한국경제_IT",
@@ -13,7 +886,7 @@
       "date": "2026-12-22T02:18:46+00:00"
     },
     {
-      "id": "5428715393361516344",
+      "id": "1201003631579799190",
       "title": "와이바이오로직스, 7억8000만달러 기술수출 이끈 글로벌 BD 전문가 영입",
       "url": "https://www.hankyung.com/article/202612224986i",
       "source": "한국경제_IT",
@@ -23,28 +896,7 @@
       "date": "2026-12-22T02:08:48+00:00"
     },
     {
-      "id": "7778207586159096161",
-      "title": "\"100㎞ 뛰면 끝?\"…수십만원짜리 초경량 러닝화에 꽂힌 이유 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612188268i",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T02:00:02+00:00"
-    },
-    {
-      "id": "8985786255646291223",
-      "title": "산타랠리에도 웃지 못하는 채권시장…AI 투자에 '경고등'",
-      "url": "https://www.hankyung.com/article/202612224883i",
-      "source": "한국경제_국제",
-      "topics": [
-        "AI",
-        "금융(국내)"
-      ],
-      "date": "2026-12-22T01:55:03+00:00"
-    },
-    {
-      "id": "4852422191565886302",
+      "id": "6268872238854689298",
       "title": "알지노믹스, 화이자 출신 항암제 연구 전문가 영입…美 신약개발 강화",
       "url": "https://www.hankyung.com/article/202612224911i",
       "source": "한국경제_IT",
@@ -54,17 +906,7 @@
       "date": "2026-12-22T01:54:59+00:00"
     },
     {
-      "id": "4201000805844180961",
-      "title": "금 58억불 수입한 이란…美 금융제재 우회하는 '황금 생명줄'",
-      "url": "https://www.hankyung.com/article/202612224588i",
-      "source": "한국경제_국제",
-      "topics": [
-        "금융(국내)"
-      ],
-      "date": "2026-12-22T01:49:41+00:00"
-    },
-    {
-      "id": "5353565726201779106",
+      "id": "8974958794853662147",
       "title": "노태문 \"AI가 진정한 동반자 되려면…사람이 '선택의 주체' 돼야\"",
       "url": "https://www.hankyung.com/article/202612224888g",
       "source": "한국경제_IT",
@@ -74,67 +916,7 @@
       "date": "2026-12-22T01:49:02+00:00"
     },
     {
-      "id": "8273232491887579104",
-      "title": "정부, 민생 회복에 50조 투입…일자리 50만개 늘린다",
-      "url": "https://www.hankyung.com/article/2026122248417",
-      "source": "한국경제_경제",
-      "topics": [
-        "정부정책"
-      ],
-      "date": "2026-12-22T01:47:50+00:00"
-    },
-    {
-      "id": "6180008608460058408",
-      "title": "한국인도 구찌 안 사더니…잘나가던 명품제국에 무슨 일이",
-      "url": "https://www.hankyung.com/article/202612224525i",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T01:47:27+00:00"
-    },
-    {
-      "id": "4899726286092702367",
-      "title": "100층 고급 아파트까지 불티…美 부자들 몰리는 '핫한 동네'",
-      "url": "https://www.hankyung.com/article/202612224833i",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T01:44:10+00:00"
-    },
-    {
-      "id": "8657082486196451315",
-      "title": "뷰티서 맞붙은 올리브영·무신사…앱 사용자 361만명 겹쳤다",
-      "url": "https://www.hankyung.com/article/202612224779g",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T01:42:20+00:00"
-    },
-    {
-      "id": "8080860772662106077",
-      "title": "머스크 \"우리가 추진체 붙잡았다!\"…사상 첫 '더블 캐치' 눈앞",
-      "url": "https://www.hankyung.com/article/2026122247587",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T01:33:09+00:00"
-    },
-    {
-      "id": "1610494513125664216",
-      "title": "대통령도 외투 입고 일한다…'가스 부국' 이란에 무슨 일이",
-      "url": "https://www.hankyung.com/article/202612224702i",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T01:30:38+00:00"
-    },
-    {
-      "id": "8018016789034043407",
+      "id": "58111869327572636",
       "title": "지씨셀, 검체검사 제도 개편 앞두고 바이오물류 사업 확대",
       "url": "https://www.hankyung.com/article/202612224723i",
       "source": "한국경제_IT",
@@ -144,18 +926,7 @@
       "date": "2026-12-22T01:19:13+00:00"
     },
     {
-      "id": "4158918511833399008",
-      "title": "中 연구원 \"AI로 암호 해독법 발견\"…비트코인·인터넷 보안 위협",
-      "url": "https://www.hankyung.com/article/202612224252i",
-      "source": "한국경제_국제",
-      "topics": [
-        "AI",
-        "정보보안"
-      ],
-      "date": "2026-12-22T01:01:06+00:00"
-    },
-    {
-      "id": "8766111852391087871",
+      "id": "4188681738472010470",
       "title": "“셀트리온, 키트루다 특허 만료에 기회…자체 생산·판매망 강점”",
       "url": "https://www.hankyung.com/article/202612213219i",
       "source": "한국경제_IT",
@@ -165,67 +936,7 @@
       "date": "2026-12-22T01:00:02+00:00"
     },
     {
-      "id": "4900650919396953621",
-      "title": "\"퇴근했으면 쉬어라\"…日, 근무 간 휴식 시간 의무화 검토",
-      "url": "https://www.hankyung.com/article/2026122246257",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T00:56:25+00:00"
-    },
-    {
-      "id": "7473442795071280817",
-      "title": "젠슨 황, 직원들에 사과…“신뢰 되찾고 더 나은 리더 될 것”",
-      "url": "https://www.hankyung.com/article/2026122246211",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T00:48:22+00:00"
-    },
-    {
-      "id": "5127368607132276600",
-      "title": "잘나가던 中 AI 기업들 '초긴장'…시진핑이 불편해하는 이유",
-      "url": "https://www.hankyung.com/article/202612224602i",
-      "source": "한국경제_경제",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-22T00:45:06+00:00"
-    },
-    {
-      "id": "5338568472075028128",
-      "title": "美 은행 유동성 규제 개편 '제동'…국채 수요 위축 우려도",
-      "url": "https://www.hankyung.com/article/202612224581i",
-      "source": "한국경제_국제",
-      "topics": [
-        "정부정책"
-      ],
-      "date": "2026-12-22T00:37:41+00:00"
-    },
-    {
-      "id": "1703475184469850889",
-      "title": "[단독] 美, 현대차 멕시코산 트레일러에 덤핑 최종 판정",
-      "url": "https://www.hankyung.com/article/202612200904i",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T00:34:59+00:00"
-    },
-    {
-      "id": "2319319313263196771",
-      "title": "\"송도갈비서 이 돼지고기 굽는다\"…도드람 유통망 확대",
-      "url": "https://www.hankyung.com/article/202612224533g",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T00:32:04+00:00"
-    },
-    {
-      "id": "8676999380519928625",
+      "id": "6182302961082211869",
       "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
       "url": "https://www.hankyung.com/article/202612224492i",
       "source": "한국경제_IT",
@@ -235,48 +946,7 @@
       "date": "2026-12-22T00:31:36+00:00"
     },
     {
-      "id": "444041462867493676",
-      "title": "편의점 30만개 한정 판매…연말 사로잡을 '이 과자'",
-      "url": "https://www.hankyung.com/article/202612224501g",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T00:25:59+00:00"
-    },
-    {
-      "id": "1972263035343667941",
-      "title": "1340억원짜리 AI 나오나…오픈AI가 꺼내든 '비밀 카드'",
-      "url": "https://www.hankyung.com/article/202612224469i",
-      "source": "한국경제_국제",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-22T00:19:41+00:00"
-    },
-    {
-      "id": "1933560734617710098",
-      "title": "\"하정우 결혼 답례품 맛본다\"…세븐일레븐서 풀린 샴페인",
-      "url": "https://www.hankyung.com/article/202612224316g",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-22T00:18:37+00:00"
-    },
-    {
-      "id": "5428009844829279146",
-      "title": "월가 은행들, AI 해킹에 비상…보안 비용 급증에 주가도 하락",
-      "url": "https://www.hankyung.com/article/202612224446i",
-      "source": "한국경제_경제",
-      "topics": [
-        "AI",
-        "정보보안"
-      ],
-      "date": "2026-12-22T00:18:07+00:00"
-    },
-    {
-      "id": "3032352700739779851",
+      "id": "2860238135869192293",
       "title": "메타바이오메드 공개매수 오늘 마감…주주협의회 “지투지, 6900원까지 올려라”",
       "url": "https://www.hankyung.com/article/202612224437i",
       "source": "한국경제_IT",
@@ -286,17 +956,7 @@
       "date": "2026-12-22T00:05:29+00:00"
     },
     {
-      "id": "7225981052294475888",
-      "title": "“AI 경쟁 멈추지 않으면 인류 멸종”…AI 개발자들의 연말 모임",
-      "url": "https://www.hankyung.com/article/202612224413i",
-      "source": "한국경제_경제",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-22T00:05:09+00:00"
-    },
-    {
-      "id": "594757779163798157",
+      "id": "873323038198099608",
       "title": "영화인 줄 알았더니 우리 집이네…한가인도 놀란 '천만 앱' [손안의 패권전쟁⑦]",
       "url": "https://www.hankyung.com/article/202612190342g",
       "source": "한국경제_IT",
@@ -306,7 +966,7 @@
       "date": "2026-12-22T00:04:48+00:00"
     },
     {
-      "id": "5633847371159065833",
+      "id": "5338735556604360558",
       "title": "지씨셀, 콜드체인 경쟁력 앞세워 바이오물류 사업 키운다",
       "url": "https://www.hankyung.com/article/202612224400i",
       "source": "한국경제_IT",
@@ -316,7 +976,7 @@
       "date": "2026-12-21T23:56:55+00:00"
     },
     {
-      "id": "5958194030765002939",
+      "id": "9177254817952266354",
       "title": "온코닉테라퓨틱스, JPM 헬스케어 공식 초청… 글로벌 빅파마와 협력 논의한다",
       "url": "https://www.hankyung.com/article/202612224367i",
       "source": "한국경제_IT",
@@ -326,7 +986,7 @@
       "date": "2026-12-21T23:52:25+00:00"
     },
     {
-      "id": "1076969906241781130",
+      "id": "3441691864537787328",
       "title": "디오, '2026 피날레 세미나' 성료 … 디지털 임플란트 노하우 공유",
       "url": "https://www.hankyung.com/article/202612224337i",
       "source": "한국경제_IT",
@@ -336,7 +996,7 @@
       "date": "2026-12-21T23:43:50+00:00"
     },
     {
-      "id": "8737738429349443030",
+      "id": "5219011824937300532",
       "title": "노을, 한-멕시코 AI·디지털정부 민관협력사절단 참가 ... 중남미 사업기회 찾는다",
       "url": "https://www.hankyung.com/article/202612224298i",
       "source": "한국경제_IT",
@@ -348,47 +1008,18 @@
       "date": "2026-12-21T23:30:28+00:00"
     },
     {
-      "id": "4304964708285541958",
-      "title": "샘 올트먼의 수상한 행보…400억 들여 생존형 저택 짓는다",
-      "url": "https://www.hankyung.com/article/2026122242717",
-      "source": "한국경제_국제",
+      "id": "8202915976375508247",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "source": "Dark Reading",
       "topics": [
-        "기타"
+        "AI",
+        "IT"
       ],
-      "date": "2026-12-21T23:28:25+00:00"
+      "date": "2026-12-21T23:18:38+00:00"
     },
     {
-      "id": "1267642719887336172",
-      "title": "\"이틀 만에 1000개 완판\"…세븐일레븐 딸기머랭롤 뜬다",
-      "url": "https://www.hankyung.com/article/202612224222g",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T23:25:32+00:00"
-    },
-    {
-      "id": "4975785205915706123",
-      "title": "[밤 사이 해외 뉴스 영상] 푸틴이 반긴 트럼프의 '안보 재편'…美·유럽 동맹 균열",
-      "url": "https://www.hankyung.com/article/202612224255i",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T23:12:45+00:00"
-    },
-    {
-      "id": "8067715011216264940",
-      "title": "이란 \"미국이 영공 침범…미군 쿠웨이트 기지 공격\"",
-      "url": "https://www.hankyung.com/article/2026122242747",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T23:12:28+00:00"
-    },
-    {
-      "id": "2094744252464694814",
+      "id": "5997276361501547923",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
@@ -400,7 +1031,7 @@
       "date": "2026-12-21T23:05:56+00:00"
     },
     {
-      "id": "8303490899433913831",
+      "id": "1463327783787095316",
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "source": "The Verge AI",
@@ -412,78 +1043,7 @@
       "date": "2026-12-21T23:05:26+00:00"
     },
     {
-      "id": "7082091265947731497",
-      "title": "[밤 사이 해외 뉴스] 초보자가 몇 시간 만에…AI 해킹 91배 폭증",
-      "url": "https://www.hankyung.com/article/202612224209i",
-      "source": "한국경제_경제",
-      "topics": [
-        "AI",
-        "정보보안"
-      ],
-      "date": "2026-12-21T23:02:04+00:00"
-    },
-    {
-      "id": "6552299537086345280",
-      "title": "직원들에 재차 사과한 젠슨 황…\"뼈아픈 교훈을 얻었다\"",
-      "url": "https://www.hankyung.com/article/202612224191H",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T22:57:06+00:00"
-    },
-    {
-      "id": "8659993455455074229",
-      "title": "설에 '한우' 선물하려고 했는데…벌써부터 걱정되는 이유",
-      "url": "https://www.hankyung.com/article/2026122241937",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T22:54:30+00:00"
-    },
-    {
-      "id": "6486501963005716075",
-      "title": "머스크, 성탄 선물로 주식 '4조원' 쐈는데…부모들 뜻밖의 반응",
-      "url": "https://www.hankyung.com/article/202612224199i",
-      "source": "한국경제_국제",
-      "topics": [
-        "금융(국내)"
-      ],
-      "date": "2026-12-21T22:51:10+00:00"
-    },
-    {
-      "id": "6111043879774235860",
-      "title": "美 아이들 계좌에 주식 2주씩 꽂아줬다…머스크 '통 큰 기부'",
-      "url": "https://www.hankyung.com/article/2026122241757",
-      "source": "한국경제_국제",
-      "topics": [
-        "금융(국내)"
-      ],
-      "date": "2026-12-21T22:39:04+00:00"
-    },
-    {
-      "id": "5045113682800206078",
-      "title": "1년 만에 최저 찍은 구리값 반등…칠레 광산 가동 중단에 공급 불안",
-      "url": "https://www.hankyung.com/article/202612224163i",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T22:16:18+00:00"
-    },
-    {
-      "id": "6775017475605604081",
-      "title": "이재용도 샀다…'2억4000만원짜리' 회장님 車 뭐길래 [신차털기]",
-      "url": "https://www.hankyung.com/article/202612213262g",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T22:00:01+00:00"
-    },
-    {
-      "id": "7021732675407875870",
+      "id": "8056589186711800775",
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "source": "Dark Reading",
@@ -493,67 +1053,7 @@
       "date": "2026-12-21T21:48:37+00:00"
     },
     {
-      "id": "2364505058831476092",
-      "title": "AI 확산에 달라진 고용시장…글로벌기업 기술직 신규채용 29% 감소",
-      "url": "https://www.hankyung.com/article/2026122241147",
-      "source": "한국경제_국제",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T21:47:56+00:00"
-    },
-    {
-      "id": "1084861147929630977",
-      "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
-      "url": "https://www.hankyung.com/article/2026120995596",
-      "source": "한국경제_경제",
-      "topics": [
-        "금융(국내)"
-      ],
-      "date": "2026-12-21T21:30:02+00:00"
-    },
-    {
-      "id": "7274732860939982281",
-      "title": "美전문가 \"한국 핵잠, 당분간 진전 어려워…한미 신뢰 부족\"",
-      "url": "https://www.hankyung.com/article/2026122240737",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T21:09:48+00:00"
-    },
-    {
-      "id": "2894569040653636145",
-      "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
-      "url": "https://www.hankyung.com/article/2026122136211",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T21:00:09+00:00"
-    },
-    {
-      "id": "3004963405972248302",
-      "title": "美서 만든건데 한국 와서 먹는다…1400만뷰 아이스크림 정체 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612177433i",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T21:00:09+00:00"
-    },
-    {
-      "id": "8137945626970093560",
-      "title": "\"새벽배송 포기 못해\" 쿠팡 고집했는데…네이버의 반격",
-      "url": "https://www.hankyung.com/article/202612212290g",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T21:00:08+00:00"
-    },
-    {
-      "id": "1288378766498055663",
+      "id": "3427094079297347649",
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
       "source": "Dark Reading",
@@ -565,7 +1065,7 @@
       "date": "2026-12-21T19:31:58+00:00"
     },
     {
-      "id": "1647434631360940218",
+      "id": "8487552181346408428",
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "source": "MIT Tech Review",
@@ -576,7 +1076,7 @@
       "date": "2026-12-21T19:26:41+00:00"
     },
     {
-      "id": "1389472695468593950",
+      "id": "6142812976090668304",
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "source": "The Verge AI",
@@ -587,27 +1087,7 @@
       "date": "2026-12-21T19:00:00+00:00"
     },
     {
-      "id": "2722557634576143182",
-      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-      "url": "https://www.hankyung.com/article/202612224026i",
-      "source": "한국경제_경제",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T16:11:44+00:00"
-    },
-    {
-      "id": "6145046385524432424",
-      "title": "中, '전략광물' 갈륨 3년반 만에 美 수출",
-      "url": "https://www.hankyung.com/article/2026122139841",
-      "source": "한국경제_국제",
-      "topics": [
-        "컨설팅"
-      ],
-      "date": "2026-12-21T15:59:52+00:00"
-    },
-    {
-      "id": "7916776489607136278",
+      "id": "4536992326501033909",
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
       "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
       "source": "Dark Reading",
@@ -619,17 +1099,19 @@
       "date": "2026-12-21T15:27:39+00:00"
     },
     {
-      "id": "7641928850787707211",
-      "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
-      "url": "https://www.hankyung.com/article/202612214003i",
-      "source": "한국경제_경제",
+      "id": "7772597788791195496",
+      "title": "AI, quantum computers and your encryption: What changed and what to do now",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+      "source": "ESET Blog",
       "topics": [
-        "AI"
+        "AI",
+        "IT",
+        "컨설팅"
       ],
-      "date": "2026-12-21T15:07:31+00:00"
+      "date": "2026-12-21T15:07:49+00:00"
     },
     {
-      "id": "1895838729100409332",
+      "id": "1432099718925129995",
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
       "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "source": "The Verge AI",
@@ -640,17 +1122,7 @@
       "date": "2026-12-21T15:00:00+00:00"
     },
     {
-      "id": "3293392424482675542",
-      "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
-      "url": "https://www.hankyung.com/article/202612213983i",
-      "source": "한국경제_경제",
-      "topics": [
-        "금융(국내)"
-      ],
-      "date": "2026-12-21T14:21:56+00:00"
-    },
-    {
-      "id": "8080951791547539682",
+      "id": "8690098616445354157",
       "title": "America's Cybersecurity Wake-Up Call",
       "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
       "source": "Dark Reading",
@@ -661,7 +1133,7 @@
       "date": "2026-12-21T14:00:24+00:00"
     },
     {
-      "id": "2185383709027952902",
+      "id": "4832524143674545830",
       "title": "Instinct is the first AI agent given access to Amazon listings",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "source": "The Verge AI",
@@ -672,17 +1144,7 @@
       "date": "2026-12-21T14:00:00+00:00"
     },
     {
-      "id": "1906377510971119043",
-      "title": "급식 밥 두 그릇 먹었다가…질책에 촬영까지 당한 고교생들",
-      "url": "https://www.hankyung.com/article/2026122139677",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T13:29:22+00:00"
-    },
-    {
-      "id": "3680185122167596259",
+      "id": "2892834530670595493",
       "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
       "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
       "source": "MIT Tech Review",
@@ -693,27 +1155,7 @@
       "date": "2026-12-21T13:10:00+00:00"
     },
     {
-      "id": "6769767855994528971",
-      "title": "\"즉시 대피 준비\"…日 홋카이도 강진에 182개 지자체 경계",
-      "url": "https://www.hankyung.com/article/2026122139357",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T12:34:17+00:00"
-    },
-    {
-      "id": "7845491565511999433",
-      "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
-      "url": "https://www.hankyung.com/article/202612213929i",
-      "source": "한국경제_경제",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T12:25:06+00:00"
-    },
-    {
-      "id": "8094283866935238823",
+      "id": "7241052138842545408",
       "title": "Meta Spies on Muse Conversations",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "source": "Schneier on Security",
@@ -724,17 +1166,7 @@
       "date": "2026-12-21T12:02:10+00:00"
     },
     {
-      "id": "189479035979506703",
-      "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
-      "url": "https://www.hankyung.com/article/202612212738g",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T12:00:02+00:00"
-    },
-    {
-      "id": "7473702846921951044",
+      "id": "7466390327424566924",
       "title": "When we look at AI all we see is ourselves",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "source": "The Verge AI",
@@ -745,17 +1177,7 @@
       "date": "2026-12-21T12:00:00+00:00"
     },
     {
-      "id": "3149116836677826095",
-      "title": "\"시위 폭력 피하자\"…프랑스 대선 투표 일주일 당긴다",
-      "url": "https://www.hankyung.com/article/2026122137997",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T11:53:53+00:00"
-    },
-    {
-      "id": "8920545905141095294",
+      "id": "701700852365124992",
       "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
       "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
       "source": "Dark Reading",
@@ -768,27 +1190,7 @@
       "date": "2026-12-21T11:30:35+00:00"
     },
     {
-      "id": "1983335081724369675",
-      "title": "청소하던 미중년, 55세 퇴사 후 첫 생방송에 2만명 몰려",
-      "url": "https://www.hankyung.com/article/2026122138477",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T11:29:35+00:00"
-    },
-    {
-      "id": "8137605659179955888",
-      "title": "'별별 기네스'…해발 5895m 킬리만자로 정상서 스탠드업 코미디 공연",
-      "url": "https://www.hankyung.com/article/2026122138547",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T11:27:19+00:00"
-    },
-    {
-      "id": "9033994333294434437",
+      "id": "277934312457114116",
       "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
       "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
       "source": "Dark Reading",
@@ -800,7 +1202,7 @@
       "date": "2026-12-21T11:14:11+00:00"
     },
     {
-      "id": "6566930792578209011",
+      "id": "8141111249258297448",
       "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
       "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
       "source": "Dark Reading",
@@ -812,67 +1214,18 @@
       "date": "2026-12-21T11:05:15+00:00"
     },
     {
-      "id": "1855090656007943895",
-      "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612213624i",
-      "source": "한국경제_경제",
+      "id": "6729492943761292831",
+      "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+      "source": "ESET Blog",
       "topics": [
-        "기타"
+        "AI",
+        "IT"
       ],
-      "date": "2026-12-21T11:00:03+00:00"
+      "date": "2026-12-21T10:00:00+00:00"
     },
     {
-      "id": "2282364465310608739",
-      "title": "헐값에 팔릴 뻔한 14세기 명작…'예상가 13억원' 경매 나온다",
-      "url": "https://www.hankyung.com/article/2026122138077",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T10:42:23+00:00"
-    },
-    {
-      "id": "1149378282429549887",
-      "title": "우리은행, AI 에이전트 250여개 도입한다",
-      "url": "https://www.hankyung.com/article/2026122138131",
-      "source": "한국경제_경제",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T10:35:43+00:00"
-    },
-    {
-      "id": "5373388703595905321",
-      "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
-      "url": "https://www.hankyung.com/article/202612213804i",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T10:24:05+00:00"
-    },
-    {
-      "id": "2227681404934333881",
-      "title": "아리바이오, 中 푸싱제약과 경구용 치매약 AR1001 글로벌 판권 본계약",
-      "url": "https://www.hankyung.com/article/202612213809i",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T10:23:33+00:00"
-    },
-    {
-      "id": "7797648174788564720",
-      "title": "\"열정 대신 '이것'\" 기업들 달라졌다…인재상까지 바꾼 AI [분석+]",
-      "url": "https://www.hankyung.com/article/202612213490g",
-      "source": "한국경제_IT",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T10:00:02+00:00"
-    },
-    {
-      "id": "4034788599305692165",
+      "id": "5423252632709508494",
       "title": "The six worst technologies of 2026",
       "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
       "source": "MIT Tech Review",
@@ -883,228 +1236,7 @@
       "date": "2026-12-21T10:00:00+00:00"
     },
     {
-      "id": "8456079826916987499",
-      "title": "LG화학, 보육원에 성탄 선물 전달",
-      "url": "https://www.hankyung.com/article/2026122136521",
-      "source": "한국경제_경제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T09:22:29+00:00"
-    },
-    {
-      "id": "4378519017832438169",
-      "title": "이억원 '사람 살리는 금융' 캠페인 참여",
-      "url": "https://www.hankyung.com/article/2026122136531",
-      "source": "한국경제_경제",
-      "topics": [
-        "금융(국내)"
-      ],
-      "date": "2026-12-21T09:21:53+00:00"
-    },
-    {
-      "id": "8690515145059615636",
-      "title": "日 '평화헌법 수호' 히구치 도쿄대 교수 별세",
-      "url": "https://www.hankyung.com/article/2026122136461",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T09:19:15+00:00"
-    },
-    {
-      "id": "6811267442420610749",
-      "title": "美 고금리 충격파…제록스도 자금난에 '휘청'",
-      "url": "https://www.hankyung.com/article/2026122136331",
-      "source": "한국경제_국제",
-      "topics": [
-        "금융(국내)"
-      ],
-      "date": "2026-12-21T08:57:58+00:00"
-    },
-    {
-      "id": "7453272926144076900",
-      "title": "'듄3' 시사회 취소한 중국…\"달라이 라마 의상서 영감\" 문제 됐나",
-      "url": "https://www.hankyung.com/article/2026122137107",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:57:41+00:00"
-    },
-    {
-      "id": "1244137394323139572",
-      "title": "美 의회 65년 관행 깨졌다…국방수권법 연내 처리 불발",
-      "url": "https://www.hankyung.com/article/2026122136341",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:57:03+00:00"
-    },
-    {
-      "id": "766920210117368647",
-      "title": "[포토] 칠레 독성물질 유출 '위생 경보'",
-      "url": "https://www.hankyung.com/article/2026122136311",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:56:32+00:00"
-    },
-    {
-      "id": "3638665669339787369",
-      "title": "중동 포성 커지자 유가 90달러 재돌파",
-      "url": "https://www.hankyung.com/article/2026122136301",
-      "source": "한국경제_국제",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:55:39+00:00"
-    },
-    {
-      "id": "2853040522178676220",
-      "title": "개미 83명이 뭉쳤더니…최대주주 자리까지 꿰찼다",
-      "url": "https://www.hankyung.com/article/2026122136051",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:33:25+00:00"
-    },
-    {
-      "id": "2269179642584821622",
-      "title": "'기적의 비만약' 등장에…1순위 당뇨 치료제도 교체",
-      "url": "https://www.hankyung.com/article/2026122136071",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:32:45+00:00"
-    },
-    {
-      "id": "3186007026608503653",
-      "title": "에이비엘바이오, 담도암 신약…개발 성과로 기술료 80억 수령",
-      "url": "https://www.hankyung.com/article/2026122136081",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:32:20+00:00"
-    },
-    {
-      "id": "6905381667685913822",
-      "title": "대웅제약 '나보타' 연 매출 3000억 돌파 눈앞",
-      "url": "https://www.hankyung.com/article/2026122136091",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:31:56+00:00"
-    },
-    {
-      "id": "2170458776538548910",
-      "title": "K바이오 상장사 매출 30조 돌파",
-      "url": "https://www.hankyung.com/article/2026122136101",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:31:32+00:00"
-    },
-    {
-      "id": "6959439645229290233",
-      "title": "HLB바이오 \"동물실험 없는 차세대 비임상시험 내년 시작\"",
-      "url": "https://www.hankyung.com/article/2026122135681",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T08:30:28+00:00"
-    },
-    {
-      "id": "5755788596819090867",
-      "title": "메타바이오메드, 지투지바이오 공개매수에 반격…주당 5500원 제시",
-      "url": "https://www.hankyung.com/article/202612213351i",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T07:25:13+00:00"
-    },
-    {
-      "id": "3159136452141260799",
-      "title": "등본 떼고 기차표 사고…앱 대신 'AI 비서'가 다 해준다",
-      "url": "https://www.hankyung.com/article/2026122120191",
-      "source": "한국경제_IT",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T07:09:28+00:00"
-    },
-    {
-      "id": "8152574877752095789",
-      "title": "토스, 네이버 맞수로…'네카오' 대체한다",
-      "url": "https://www.hankyung.com/article/2026122120241",
-      "source": "한국경제_IT",
-      "topics": [
-        "기타"
-      ],
-      "date": "2026-12-21T07:09:05+00:00"
-    },
-    {
-      "id": "7452219231903401175",
-      "title": "사이버안보 붕괴 위험에…美 'AI 암호해독 연구' 금지령",
-      "url": "https://www.hankyung.com/article/2026122120291",
-      "source": "한국경제_IT",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T07:07:17+00:00"
-    },
-    {
-      "id": "7400941240354146399",
-      "title": "오픈AI \"이젠 방패의 시간\"…해킹 막는 K화이트해커 키운다",
-      "url": "https://www.hankyung.com/article/2026122120281",
-      "source": "한국경제_IT",
-      "topics": [
-        "AI",
-        "정보보안"
-      ],
-      "date": "2026-12-21T07:05:36+00:00"
-    },
-    {
-      "id": "2647897152157047313",
-      "title": "카카오·티맵, 안경 속으로…K테크 'AI 글라스 생태계' 넓힌다",
-      "url": "https://www.hankyung.com/article/2026122120361",
-      "source": "한국경제_IT",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T07:04:14+00:00"
-    },
-    {
-      "id": "320821698896240767",
-      "title": "NBA 뛰는 '전술 AI'…선수들 모아놓고 \"3점슛으로 무너뜨리세요\"",
-      "url": "https://www.hankyung.com/article/2026122120351",
-      "source": "한국경제_IT",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T07:02:37+00:00"
-    },
-    {
-      "id": "2126337385546599248",
-      "title": "사주풀이 AI 무당에 꽂힌 2030…인스타·당근보다 자주 찾는다",
-      "url": "https://www.hankyung.com/article/2026122120341",
-      "source": "한국경제_IT",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-21T07:00:58+00:00"
-    },
-    {
-      "id": "6708370187641394857",
+      "id": "55294424981309038",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "source": "The Verge AI",
@@ -1116,51 +1248,7 @@
       "date": "2026-12-21T02:03:04+00:00"
     },
     {
-      "id": "825737491383815942",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-20T11:59:15+00:00"
-    },
-    {
-      "id": "7660046059287733330",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge AI",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-19T15:00:00+00:00"
-    },
-    {
-      "id": "3109366217255333588",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge AI",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-19T14:00:00+00:00"
-    },
-    {
-      "id": "5766517098859896665",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-19T13:00:00+00:00"
-    },
-    {
-      "id": "3253826983122176637",
+      "id": "672024500292934486",
       "title": "Friday Squid Blogging: Two Hours of Squid",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
       "source": "Schneier on Security",
@@ -1171,7 +1259,7 @@
       "date": "2026-12-18T22:03:46+00:00"
     },
     {
-      "id": "1555046102251041487",
+      "id": "8116663736910106334",
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
       "source": "Dark Reading",
@@ -1183,7 +1271,7 @@
       "date": "2026-12-18T21:36:22+00:00"
     },
     {
-      "id": "6645039908994894238",
+      "id": "4060686074006229630",
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
       "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
       "source": "Dark Reading",
@@ -1194,7 +1282,7 @@
       "date": "2026-12-18T20:11:56+00:00"
     },
     {
-      "id": "8836815819436650955",
+      "id": "8023504824206845805",
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "source": "Dark Reading",
@@ -1207,7 +1295,7 @@
       "date": "2026-12-18T18:38:26+00:00"
     },
     {
-      "id": "3732307075151991684",
+      "id": "2883212098446994480",
       "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
       "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
       "source": "Dark Reading",
@@ -1217,7 +1305,7 @@
       "date": "2026-12-18T15:00:00+00:00"
     },
     {
-      "id": "5007246107081777736",
+      "id": "2572307938331662830",
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
       "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
       "source": "Dark Reading",
@@ -1229,7 +1317,7 @@
       "date": "2026-12-18T14:00:00+00:00"
     },
     {
-      "id": "7137698142369492992",
+      "id": "4666637961749722291",
       "title": "The Download: Changing Hollywood’s longevity narrative",
       "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
       "source": "MIT Tech Review",
@@ -1240,7 +1328,7 @@
       "date": "2026-12-18T13:10:00+00:00"
     },
     {
-      "id": "8166196059700189072",
+      "id": "107846306063412542",
       "title": "AI Used to Recover Shredded Documents",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "source": "Schneier on Security",
@@ -1251,7 +1339,7 @@
       "date": "2026-12-18T12:01:55+00:00"
     },
     {
-      "id": "7052399472544361282",
+      "id": "7843707560521772464",
       "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
       "source": "ESET Blog",
@@ -1262,7 +1350,7 @@
       "date": "2026-12-18T10:30:30+00:00"
     },
     {
-      "id": "31286171736842553",
+      "id": "8816789166782856712",
       "title": "Vibe coding: When AI code works but isn’t secure",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
       "source": "ESET Blog",
@@ -1273,7 +1361,7 @@
       "date": "2026-12-18T10:00:00+00:00"
     },
     {
-      "id": "7018656888285318559",
+      "id": "3223328742721916966",
       "title": "Why people aren’t always on board with longevity research",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "source": "MIT Tech Review",
@@ -1283,7 +1371,7 @@
       "date": "2026-12-18T10:00:00+00:00"
     },
     {
-      "id": "8580903291430987",
+      "id": "8560387052037063637",
       "title": "The shocking methane math of the data center boom",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "source": "MIT Tech Review",
@@ -1294,7 +1382,17 @@
       "date": "2026-12-18T10:00:00+00:00"
     },
     {
-      "id": "7094958834838096101",
+      "id": "8218449370046275292",
+      "title": "Leading change at a legacy institution: Lessons from the World Bank",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+      "source": "McKinsey",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "8751575597325098477",
       "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
       "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
       "source": "McKinsey",
@@ -1305,17 +1403,7 @@
       "date": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "3679810552492362356",
-      "title": "Leading change at a legacy institution: Lessons from the World Bank",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
-      "source": "McKinsey",
-      "topics": [
-        "IT"
-      ],
-      "date": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "264611472574001725",
+      "id": "8813012282739877922",
       "title": "Economic conditions outlook, 2026",
       "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
       "source": "McKinsey",
@@ -1325,7 +1413,7 @@
       "date": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "8547427222992448672",
+      "id": "8784248053866914999",
       "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
       "source": "Dark Reading",
@@ -1335,7 +1423,7 @@
       "date": "2026-12-17T22:55:02+00:00"
     },
     {
-      "id": "5353043432135867947",
+      "id": "7510889616327545808",
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
       "source": "Dark Reading",
@@ -1346,7 +1434,7 @@
       "date": "2026-12-17T22:35:32+00:00"
     },
     {
-      "id": "9100190083197252003",
+      "id": "704598029563205434",
       "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
       "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
       "source": "Dark Reading",
@@ -1358,7 +1446,7 @@
       "date": "2026-12-17T21:30:07+00:00"
     },
     {
-      "id": "2775944442685365578",
+      "id": "8254162072854330118",
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
       "source": "MIT Tech Review",
@@ -1368,19 +1456,7 @@
       "date": "2026-12-17T18:30:17+00:00"
     },
     {
-      "id": "6623534104469891403",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "source": "MIT Tech Review",
-      "topics": [
-        "AI",
-        "IT",
-        "정보보안"
-      ],
-      "date": "2026-12-17T13:10:00+00:00"
-    },
-    {
-      "id": "2309711943463391359",
+      "id": "8016237446229010611",
       "title": "New Cryptanalytic Results Against ECC",
       "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
       "source": "Schneier on Security",
@@ -1392,18 +1468,7 @@
       "date": "2026-12-17T12:06:30+00:00"
     },
     {
-      "id": "6132118960803831644",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "source": "MIT Tech Review",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-17T11:00:00+00:00"
-    },
-    {
-      "id": "7186785953110234766",
+      "id": "7972854029370030519",
       "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
       "url": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
       "source": "ESET Blog",
@@ -1415,19 +1480,7 @@
       "date": "2026-12-17T09:45:00+00:00"
     },
     {
-      "id": "80863791994299263",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review",
-      "topics": [
-        "AI",
-        "IT",
-        "정보보안"
-      ],
-      "date": "2026-12-17T09:40:09+00:00"
-    },
-    {
-      "id": "8260311240910410212",
+      "id": "5643589599142788015",
       "title": "What to do if your email is hacked",
       "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
       "source": "ESET Blog",
@@ -1438,7 +1491,7 @@
       "date": "2026-12-17T08:00:00+00:00"
     },
     {
-      "id": "5497881664689944585",
+      "id": "4910924264189502507",
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "source": "Dark Reading",
@@ -1450,7 +1503,7 @@
       "date": "2026-12-17T06:00:00+00:00"
     },
     {
-      "id": "8752851928833746122",
+      "id": "7976165674067082663",
       "title": "Pricing to win in corporate and commercial banking",
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
       "source": "McKinsey",
@@ -1462,7 +1515,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "7023721343969488997",
+      "id": "5335683702968761747",
       "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
       "source": "McKinsey",
@@ -1472,7 +1525,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "148418482284467093",
+      "id": "4768353949145162015",
       "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
       "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
       "source": "McKinsey",
@@ -1483,7 +1536,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "7647107000404782357",
+      "id": "11119940622363155",
       "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
       "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
       "source": "McKinsey",
@@ -1493,7 +1546,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "5320307589980081833",
+      "id": "435760205080609156",
       "title": "Beyond backup: The new economics of battery storage at AI data centers",
       "url": "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers",
       "source": "McKinsey",
@@ -1504,7 +1557,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "3568549216045281879",
+      "id": "5188008344822946875",
       "title": "From muscle to momentum: The velocity premium in synergy realization",
       "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
       "source": "McKinsey",
@@ -1515,7 +1568,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "9116720138455777066",
+      "id": "5401239937295414750",
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
       "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
       "source": "Dark Reading",
@@ -1527,7 +1580,7 @@
       "date": "2026-12-16T22:23:17+00:00"
     },
     {
-      "id": "4967011603740026075",
+      "id": "24545571328413178",
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
       "source": "Dark Reading",
@@ -1538,7 +1591,7 @@
       "date": "2026-12-16T20:38:20+00:00"
     },
     {
-      "id": "7115787399145679891",
+      "id": "6456699329050232157",
       "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
       "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
       "source": "ESET Blog",
@@ -1548,7 +1601,7 @@
       "date": "2026-12-16T18:51:30+00:00"
     },
     {
-      "id": "4831568755013333622",
+      "id": "2773657565132869441",
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
       "source": "Dark Reading",
@@ -1561,7 +1614,7 @@
       "date": "2026-12-16T15:48:55+00:00"
     },
     {
-      "id": "4025842687864611515",
+      "id": "2372264963510331320",
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
       "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
       "source": "Dark Reading",
@@ -1574,7 +1627,7 @@
       "date": "2026-12-16T14:46:24+00:00"
     },
     {
-      "id": "2140055844380540699",
+      "id": "5318159684045996926",
       "title": "Hacking the Law",
       "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
       "source": "Schneier on Security",
@@ -1587,7 +1640,7 @@
       "date": "2026-12-16T12:02:57+00:00"
     },
     {
-      "id": "1256391530280453193",
+      "id": "1357362250270036290",
       "title": "RandReaper: UEFI wiper targets an Israeli company",
       "url": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
       "source": "ESET Blog",
@@ -1598,7 +1651,7 @@
       "date": "2026-12-16T06:55:00+00:00"
     },
     {
-      "id": "4170972333124284468",
+      "id": "2289094273020319643",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
@@ -1611,7 +1664,7 @@
       "date": "2026-12-16T03:00:29+00:00"
     },
     {
-      "id": "7357408865147272041",
+      "id": "6545316234234541294",
       "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
       "source": "Dark Reading",
@@ -1621,7 +1674,7 @@
       "date": "2026-12-16T01:00:00+00:00"
     },
     {
-      "id": "605750951502442264",
+      "id": "1229758502555820338",
       "title": "Agents need master data management, and it needs them",
       "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
       "source": "McKinsey",
@@ -1633,7 +1686,7 @@
       "date": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "779186301545867138",
+      "id": "6407395638954404946",
       "title": "The future of US consumer credit cards: Competing beyond the rewards race",
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
       "source": "McKinsey",
@@ -1643,7 +1696,7 @@
       "date": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "5631819547476425086",
+      "id": "8114517586252818791",
       "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "source": "McKinsey",
@@ -1655,7 +1708,7 @@
       "date": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "3588006155649539958",
+      "id": "8419459771782455682",
       "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
       "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
       "source": "Dark Reading",
@@ -1666,7 +1719,7 @@
       "date": "2026-12-15T22:27:20+00:00"
     },
     {
-      "id": "4641953020650811177",
+      "id": "5182947956471097782",
       "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
       "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
       "source": "Dark Reading",
@@ -1677,7 +1730,7 @@
       "date": "2026-12-15T22:23:42+00:00"
     },
     {
-      "id": "3447510697809537630",
+      "id": "5418135945465298806",
       "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
       "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
       "source": "Dark Reading",
@@ -1689,7 +1742,7 @@
       "date": "2026-12-15T22:06:45+00:00"
     },
     {
-      "id": "7962622070959754334",
+      "id": "3070807646350269300",
       "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
       "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
       "source": "Dark Reading",
@@ -1701,7 +1754,7 @@
       "date": "2026-12-15T21:06:58+00:00"
     },
     {
-      "id": "941218602199819596",
+      "id": "6283495428544828863",
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
       "source": "Dark Reading",
@@ -1712,7 +1765,7 @@
       "date": "2026-12-15T17:46:26+00:00"
     },
     {
-      "id": "3155708744012785982",
+      "id": "7803201710337757955",
       "title": "AI Recovers Typing from Audio",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
       "source": "Schneier on Security",
@@ -1723,7 +1776,7 @@
       "date": "2026-12-15T12:03:49+00:00"
     },
     {
-      "id": "4283948475085473062",
+      "id": "6492295633694600960",
       "title": "AI in the Australian for-purpose sector: How to pilot safely",
       "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
       "source": "McKinsey",
@@ -1733,7 +1786,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "6996577058774348930",
+      "id": "2521976173191352170",
       "title": "McKinsey Global Institute: 2026 in charts",
       "url": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
       "source": "McKinsey",
@@ -1744,7 +1797,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "3158652697961099609",
+      "id": "7832764480513281882",
       "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
       "url": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
       "source": "McKinsey",
@@ -1755,7 +1808,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "2406897308629892010",
+      "id": "3872077560321865095",
       "title": "The trust imperative: Getting AI-era financial metrics right",
       "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
       "source": "McKinsey",
@@ -1766,7 +1819,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "1421561983796028526",
+      "id": "890369533501063002",
       "title": "Rethinking work for the AI era: A conversation with UKG’s Prakash Kota",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
       "source": "McKinsey",
@@ -1778,7 +1831,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "8633628010786726986",
+      "id": "5028944148558049000",
       "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
       "source": "Dark Reading",
@@ -1790,19 +1843,7 @@
       "date": "2026-12-14T22:32:08+00:00"
     },
     {
-      "id": "2696006288346221266",
-      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "source": "Dark Reading",
-      "topics": [
-        "AI",
-        "IT",
-        "정보보안"
-      ],
-      "date": "2026-12-14T20:49:59+00:00"
-    },
-    {
-      "id": "3203035841987984156",
+      "id": "4532077582007618565",
       "title": "Upcoming Speaking Engagements",
       "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
       "source": "Schneier on Security",
@@ -1812,18 +1853,7 @@
       "date": "2026-12-14T17:09:37+00:00"
     },
     {
-      "id": "6642640663526641395",
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-      "source": "Dark Reading",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-14T15:33:19+00:00"
-    },
-    {
-      "id": "825249139596394112",
+      "id": "2356997446387237299",
       "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
       "source": "Schneier on Security",
@@ -1834,7 +1864,7 @@
       "date": "2026-12-14T12:04:40+00:00"
     },
     {
-      "id": "1255820580160017653",
+      "id": "4299672985913079199",
       "title": "How to protect company data when interacting with AI",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/",
       "source": "ESET Blog",
@@ -1845,7 +1875,18 @@
       "date": "2026-12-14T10:00:00+00:00"
     },
     {
-      "id": "6684755882660217134",
+      "id": "50594918700657301",
+      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+      "source": "McKinsey",
+      "topics": [
+        "AI",
+        "컨설팅"
+      ],
+      "date": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "9076810814982373744",
       "title": "A new way to forecast and shape the future",
       "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
       "source": "McKinsey",
@@ -1855,7 +1896,7 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "7532501030474087474",
+      "id": "8996289093023855252",
       "title": "How Visma is building a software business for the AI era",
       "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
       "source": "McKinsey",
@@ -1867,18 +1908,7 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "2182368165789920869",
-      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
-      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
-      "source": "McKinsey",
-      "topics": [
-        "AI",
-        "컨설팅"
-      ],
-      "date": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "4947532533055739454",
+      "id": "6863502415337883304",
       "title": "High five: Scrolling through 2026",
       "url": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026",
       "source": "McKinsey",
@@ -1890,7 +1920,7 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "8935368973512534387",
+      "id": "5143614731380248341",
       "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
       "url": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
       "source": "McKinsey",
@@ -1900,7 +1930,7 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "1880885886439056233",
+      "id": "5598832298098368433",
       "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
       "source": "Schneier on Security",
@@ -1911,18 +1941,7 @@
       "date": "2026-12-11T22:06:33+00:00"
     },
     {
-      "id": "6971917728924415787",
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-      "source": "Dark Reading",
-      "topics": [
-        "IT",
-        "정보보안"
-      ],
-      "date": "2026-12-11T21:13:30+00:00"
-    },
-    {
-      "id": "161114559133348826",
+      "id": "8735089070044477413",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "source": "Krebs on Security",
@@ -1933,7 +1952,7 @@
       "date": "2026-12-11T13:07:34+00:00"
     },
     {
-      "id": "8325222384574799622",
+      "id": "2062282679875665417",
       "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
       "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
       "source": "Schneier on Security",
@@ -1944,7 +1963,7 @@
       "date": "2026-12-11T12:04:04+00:00"
     },
     {
-      "id": "7265005284318120033",
+      "id": "4139564906147091297",
       "title": "NemesIIS exploitation: A view from ESET MDR",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/",
       "source": "ESET Blog",
@@ -1955,7 +1974,7 @@
       "date": "2026-12-11T11:50:21+00:00"
     },
     {
-      "id": "3955854741772760181",
+      "id": "9049767977637879550",
       "title": "SMBs want expert cybersecurity support without giving up control",
       "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/",
       "source": "ESET Blog",
@@ -1966,7 +1985,7 @@
       "date": "2026-12-11T10:05:00+00:00"
     },
     {
-      "id": "3653579304875905123",
+      "id": "5775532467006666466",
       "title": "What is data security? Definition, principles and best practices",
       "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/",
       "source": "ESET Blog",
@@ -1977,7 +1996,7 @@
       "date": "2026-12-11T10:00:00+00:00"
     },
     {
-      "id": "4090803643854589546",
+      "id": "2925178920859146121",
       "title": "The more AI can do, the more purpose matters",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
       "source": "McKinsey",
@@ -1989,7 +2008,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "3830978591025991447",
+      "id": "826866093370600398",
       "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
       "source": "McKinsey",
@@ -2000,7 +2019,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "726465604022779395",
+      "id": "3500271418558462102",
       "title": "Scaling agentic AI across the healthcare revenue cycle",
       "url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
       "source": "McKinsey",
@@ -2011,7 +2030,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "323696744975091604",
+      "id": "7411739132343249717",
       "title": "Supply chain resilience in a semiconductor-powered world",
       "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
       "source": "McKinsey",
@@ -2022,7 +2041,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "1788370893901875676",
+      "id": "1851395480736510742",
       "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
       "source": "McKinsey",
@@ -2033,7 +2052,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "1187868223443153325",
+      "id": "3164441523498817196",
       "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
       "url": "https://www.eset.com/blog/en/research/predictions-2027/",
       "source": "ESET Blog",
@@ -2045,7 +2064,7 @@
       "date": "2026-12-10T13:37:53+00:00"
     },
     {
-      "id": "4254216704149672681",
+      "id": "5673927485649528235",
       "title": "Shadow AI: When employees become the IT department",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
       "source": "ESET Blog",
@@ -2056,7 +2075,7 @@
       "date": "2026-12-10T10:00:00+00:00"
     },
     {
-      "id": "8000574735249360088",
+      "id": "8169693772047090930",
       "title": "Can Macs get viruses? How to tell and what to do",
       "url": "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/",
       "source": "ESET Blog",
@@ -2067,7 +2086,7 @@
       "date": "2026-12-10T08:00:00+00:00"
     },
     {
-      "id": "7063397628396651349",
+      "id": "2605016520454214047",
       "title": "Business value and disruption from AI",
       "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
       "source": "McKinsey",
@@ -2078,7 +2097,7 @@
       "date": "2026-12-10T00:00:00+00:00"
     },
     {
-      "id": "628771214588024620",
+      "id": "5553596394251533012",
       "title": "The future of marketing: Unlocking enterprise growth with AI",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
       "source": "McKinsey",
@@ -2090,7 +2109,7 @@
       "date": "2026-12-10T00:00:00+00:00"
     },
     {
-      "id": "9140266867573017118",
+      "id": "611337286055971945",
       "title": "Why OpenAI’s chief economist is bullish on humans",
       "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
       "source": "McKinsey",
@@ -2102,7 +2121,7 @@
       "date": "2026-12-10T00:00:00+00:00"
     },
     {
-      "id": "3038608495199539242",
+      "id": "9102131825827567388",
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
@@ -2114,7 +2133,7 @@
       "date": "2026-12-09T00:42:14+00:00"
     },
     {
-      "id": "976426780008120434",
+      "id": "361210236360836760",
       "title": "In the crosshairs: How to secure cloud workloads",
       "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/",
       "source": "ESET Blog",
@@ -2126,7 +2145,7 @@
       "date": "2026-12-07T10:00:00+00:00"
     },
     {
-      "id": "3151038255887737802",
+      "id": "587130428934025470",
       "title": "European cyber sovereignty takes a practical step forward via a digital procurement mechanism",
       "url": "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/",
       "source": "ESET Blog",
@@ -2137,7 +2156,7 @@
       "date": "2026-12-03T10:00:00+00:00"
     },
     {
-      "id": "2511806348908200285",
+      "id": "5156466404021634864",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
@@ -2149,7 +2168,7 @@
       "date": "2026-12-02T15:17:48+00:00"
     },
     {
-      "id": "3778890354527287461",
+      "id": "1192006721663335791",
       "title": "Your supplier was breached. Now what?",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/",
       "source": "ESET Blog",
@@ -2159,7 +2178,7 @@
       "date": "2026-12-02T10:00:00+00:00"
     },
     {
-      "id": "4694624361332738786",
+      "id": "3308976219517563141",
       "title": "Silent takeover: New Android malware secretly streams screens",
       "url": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
       "source": "ESET Blog",
@@ -2170,7 +2189,7 @@
       "date": "2026-12-01T09:58:09+00:00"
     },
     {
-      "id": "7271880255564096916",
+      "id": "7618145282639193792",
       "title": "This month in security with Tony Anscombe – November 2026 edition",
       "url": "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/",
       "source": "ESET Blog",
@@ -2182,7 +2201,7 @@
       "date": "2026-11-30T15:19:52+00:00"
     },
     {
-      "id": "2963350612860781749",
+      "id": "3618815126058468054",
       "title": "What is cloud security? Definition, risks, and best practices",
       "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/",
       "source": "ESET Blog",
@@ -2193,7 +2212,7 @@
       "date": "2026-11-27T10:00:00+00:00"
     },
     {
-      "id": "443019414938711515",
+      "id": "1427727432796886224",
       "title": "Do you need a SIEM? How to evaluate it for your organization",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/",
       "source": "ESET Blog",
@@ -2204,7 +2223,7 @@
       "date": "2026-11-25T10:00:00+00:00"
     },
     {
-      "id": "4730445114468234732",
+      "id": "3085020831669128948",
       "title": "What is SIEM and how does it work?",
       "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/",
       "source": "ESET Blog",
@@ -2215,7 +2234,7 @@
       "date": "2026-11-25T10:00:00+00:00"
     },
     {
-      "id": "7932149206392161242",
+      "id": "391221687630509528",
       "title": "Four Habits of Tech-Savvy Leaders",
       "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
       "source": "MIT Sloan",
@@ -2227,7 +2246,7 @@
       "date": "2026-11-24T12:00:48+00:00"
     },
     {
-      "id": "4968177731503098409",
+      "id": "3386699013187291296",
       "title": "The Trouble With Continuous Personal Growth",
       "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
       "source": "MIT Sloan",
@@ -2238,7 +2257,7 @@
       "date": "2026-11-23T12:00:07+00:00"
     },
     {
-      "id": "9030571735024879203",
+      "id": "631287706371607662",
       "title": "Five myths about MSP cyber resilience (and the truth behind them)",
       "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/",
       "source": "ESET Blog",
@@ -2248,7 +2267,7 @@
       "date": "2026-11-23T10:00:00+00:00"
     },
     {
-      "id": "6251694174749770464",
+      "id": "8505160034552932359",
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
       "source": "Krebs on Security",
@@ -2260,7 +2279,7 @@
       "date": "2026-11-21T00:36:39+00:00"
     },
     {
-      "id": "4075073566650556349",
+      "id": "7165534871310114020",
       "title": "Is eBay safe? Common eBay scams to look out for",
       "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/",
       "source": "ESET Blog",
@@ -2270,7 +2289,7 @@
       "date": "2026-11-19T08:00:00+00:00"
     },
     {
-      "id": "7882529244261071820",
+      "id": "3220134781830116231",
       "title": "My IoT devices are no longer supported – is my smart home safe?",
       "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/",
       "source": "ESET Blog",
@@ -2281,7 +2300,7 @@
       "date": "2026-11-19T08:00:00+00:00"
     },
     {
-      "id": "3281577979283417035",
+      "id": "1630659282500052973",
       "title": "ESET builds on the Windows endpoint security platform to advance endpoint resilience",
       "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/",
       "source": "ESET Blog",
@@ -2292,7 +2311,7 @@
       "date": "2026-11-18T14:27:59+00:00"
     },
     {
-      "id": "5662630806118344327",
+      "id": "442953042346167838",
       "title": "Who was that trying to phone me just now? How one-ring phone scams work",
       "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/",
       "source": "ESET Blog",
@@ -2302,7 +2321,7 @@
       "date": "2026-11-18T10:00:00+00:00"
     },
     {
-      "id": "2706340924343292386",
+      "id": "943546819902700794",
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
       "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
       "source": "Krebs on Security",
@@ -2314,7 +2333,7 @@
       "date": "2026-11-18T02:52:04+00:00"
     },
     {
-      "id": "9159286959769961698",
+      "id": "3976372982147615362",
       "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
       "url": "https://sloanreview.mit.edu/article/designing-customization-journeys-to-build-more-valuable-customer-relationships/",
       "source": "MIT Sloan",
@@ -2325,7 +2344,7 @@
       "date": "2026-11-17T12:00:16+00:00"
     },
     {
-      "id": "251811428078947608",
+      "id": "1739169122223839065",
       "title": "AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/",
       "source": "ESET Blog",
@@ -2337,7 +2356,7 @@
       "date": "2026-11-16T13:35:13+00:00"
     },
     {
-      "id": "6044104253940563762",
+      "id": "436278196495310799",
       "title": "The Silent Eldercare Crisis: How Leaders Can Help",
       "url": "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help/",
       "source": "MIT Sloan",
@@ -2347,7 +2366,7 @@
       "date": "2026-11-16T12:46:23+00:00"
     },
     {
-      "id": "8002098409135924060",
+      "id": "3560427403910814614",
       "title": "How AI is changing cyber attribution, and what SOCs should do next",
       "url": "https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/",
       "source": "ESET Blog",
@@ -2357,28 +2376,7 @@
       "date": "2026-11-16T10:00:00+00:00"
     },
     {
-      "id": "7025096298020497206",
-      "title": "Is it safe to upload my passport or ID online?",
-      "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/",
-      "source": "ESET Blog",
-      "topics": [
-        "IT"
-      ],
-      "date": "2026-11-16T09:55:00+00:00"
-    },
-    {
-      "id": "2272378330068275885",
-      "title": "GTA VI isn’t out yet – and the scammers are already out in full force",
-      "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/",
-      "source": "ESET Blog",
-      "topics": [
-        "IT",
-        "정보보안"
-      ],
-      "date": "2026-11-13T10:00:00+00:00"
-    },
-    {
-      "id": "5343511691906276475",
+      "id": "1827734306632568897",
       "title": "Lessons From Tech’s Diversity Disclosures",
       "url": "https://sloanreview.mit.edu/article/lessons-from-techs-diversity-disclosures/",
       "source": "MIT Sloan",
@@ -2389,7 +2387,7 @@
       "date": "2026-11-12T12:00:12+00:00"
     },
     {
-      "id": "6706160658442445516",
+      "id": "220567574770588117",
       "title": "Who Runs the Ransomware Group Qilin?",
       "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
       "source": "Krebs on Security",
@@ -2402,7 +2400,7 @@
       "date": "2026-11-11T18:06:01+00:00"
     },
     {
-      "id": "6235932139815623331",
+      "id": "6512214885826331935",
       "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "source": "Krebs on Security",
@@ -2413,7 +2411,7 @@
       "date": "2026-11-10T21:55:03+00:00"
     },
     {
-      "id": "526989770430304450",
+      "id": "7347112477192207395",
       "title": "Do More With Sustainability Data",
       "url": "https://sloanreview.mit.edu/article/do-more-with-sustainability-data/",
       "source": "MIT Sloan",
@@ -2425,7 +2423,7 @@
       "date": "2026-11-09T12:00:41+00:00"
     },
     {
-      "id": "2345134585584955466",
+      "id": "6775025397583863311",
       "title": "Want to Rent an Internet Address at the White House?",
       "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
       "source": "Krebs on Security",
@@ -2437,7 +2435,7 @@
       "date": "2026-11-05T04:36:17+00:00"
     },
     {
-      "id": "1391767239879762405",
+      "id": "3909343476054664592",
       "title": "When Cultures Collide in Crisis",
       "url": "https://sloanreview.mit.edu/article/when-cultures-collide-in-crisis/",
       "source": "MIT Sloan",
@@ -2449,7 +2447,7 @@
       "date": "2026-11-04T12:00:49+00:00"
     },
     {
-      "id": "7303645637928443493",
+      "id": "3231986518143460380",
       "title": "The AI Governance Paradox",
       "url": "https://sloanreview.mit.edu/article/the-ai-governance-paradox/",
       "source": "MIT Sloan",
@@ -2461,7 +2459,7 @@
       "date": "2026-11-02T12:00:13+00:00"
     },
     {
-      "id": "6394059977330310641",
+      "id": "7824241845463925807",
       "title": "AI Is Thriving at Capital One",
       "url": "https://sloanreview.mit.edu/article/ai-is-thriving-at-capital-one/",
       "source": "MIT Sloan",
@@ -2473,7 +2471,7 @@
       "date": "2026-10-28T11:00:15+00:00"
     },
     {
-      "id": "5038651662251369508",
+      "id": "3428789708271271638",
       "title": "What Interruptions Say About Your Organizational Culture",
       "url": "https://sloanreview.mit.edu/article/what-interruptions-say-about-your-organizational-culture/",
       "source": "MIT Sloan",
@@ -2484,7 +2482,7 @@
       "date": "2026-10-27T11:00:35+00:00"
     },
     {
-      "id": "5700872322121946754",
+      "id": "4147161759207977401",
       "title": "Is HR Tech Undermining Your Strategy?",
       "url": "https://sloanreview.mit.edu/article/is-hr-tech-undermining-your-strategy/",
       "source": "MIT Sloan",
@@ -2496,7 +2494,7 @@
       "date": "2026-10-26T11:00:29+00:00"
     },
     {
-      "id": "8156132410265341488",
+      "id": "5132122549845478234",
       "title": "The Hidden Upside of Tech Challenges",
       "url": "https://sloanreview.mit.edu/article/the-hidden-upside-of-tech-challenges/",
       "source": "MIT Sloan",
@@ -2506,7 +2504,7 @@
       "date": "2026-10-21T11:00:48+00:00"
     },
     {
-      "id": "7084876407176125315",
+      "id": "1142061480733550699",
       "title": "Why Data Modeling Is Not Enough",
       "url": "https://sloanreview.mit.edu/article/why-data-modeling-is-not-enough/",
       "source": "MIT Sloan",
@@ -2518,7 +2516,7 @@
       "date": "2026-10-19T11:00:59+00:00"
     },
     {
-      "id": "1176122174973749654",
+      "id": "1626604835660670198",
       "title": "The Defining Challenge of Responsible AI Is Designing Systems That Preserve Human Judgment When and Where It Counts",
       "url": "https://sloanreview.mit.edu/article/the-defining-challenge-of-responsible-ai-is-designing-systems-that-preserve-human-judgment-when-and-where-it-counts/",
       "source": "MIT Sloan",
@@ -2530,7 +2528,7 @@
       "date": "2026-10-15T11:00:55+00:00"
     },
     {
-      "id": "2095869449978728507",
+      "id": "6904662062402062627",
       "title": "Why Every High-Performing Leader Needs a Pacer",
       "url": "https://sloanreview.mit.edu/article/why-every-high-performing-leader-needs-a-pacer/",
       "source": "MIT Sloan",
@@ -2541,7 +2539,7 @@
       "date": "2026-10-14T11:00:33+00:00"
     },
     {
-      "id": "3628234646891936319",
+      "id": "4691830107509258036",
       "title": "The New Rules of Brand Visibility in AI Search",
       "url": "https://sloanreview.mit.edu/article/the-new-rules-of-brand-visibility-in-ai-search/",
       "source": "MIT Sloan",
@@ -2554,7 +2552,7 @@
       "date": "2026-10-13T11:00:34+00:00"
     },
     {
-      "id": "4883473145525224322",
+      "id": "5315274463739463394",
       "title": "When Compliance Workarounds Backfire",
       "url": "https://sloanreview.mit.edu/article/when-compliance-workarounds-backfire/",
       "source": "MIT Sloan",
@@ -2568,7 +2566,7 @@
       "date": "2026-10-07T11:00:04+00:00"
     },
     {
-      "id": "6740738063780086403",
+      "id": "7537386304106451988",
       "title": "The Real Reasons Why Digital Projects Fail",
       "url": "https://sloanreview.mit.edu/article/the-real-reasons-why-digital-projects-fail/",
       "source": "MIT Sloan",
@@ -2580,7 +2578,7 @@
       "date": "2026-10-06T11:00:14+00:00"
     },
     {
-      "id": "3601740219397509685",
+      "id": "579368514830138151",
       "title": "Rehearsal Intelligence: Using Digital Twins for Crisis Readiness",
       "url": "https://sloanreview.mit.edu/article/rehearsal-intelligence-using-digital-twins-for-crisis-readiness/",
       "source": "MIT Sloan",
@@ -2592,7 +2590,7 @@
       "date": "2026-10-05T11:00:22+00:00"
     },
     {
-      "id": "8889065451929962944",
+      "id": "2036491461505698518",
       "title": "Turn Energy Efficiency Into Strategic Advantage",
       "url": "https://sloanreview.mit.edu/article/turn-energy-efficiency-into-strategic-advantage/",
       "source": "MIT Sloan",
