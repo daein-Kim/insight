@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T00:56:50.484350+00:00",
+  "updated_at": "2026-12-26T00:43:51.761774+00:00",
   "total": 150,
   "articles": [
     {
-      "id": "6633393130540306852",
+      "id": "3833450622104567513",
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
@@ -13,7 +13,38 @@
       "date": "2027-02-09T16:00:00+00:00"
     },
     {
-      "id": "4197308868133323318",
+      "id": "7298429141651533050",
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "source": "Schneier on Security",
+      "topics": [
+        "기타"
+      ],
+      "date": "2026-12-25T22:01:41+00:00"
+    },
+    {
+      "id": "1122466066015418729",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "6914653098381859540",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Tech Review",
+      "topics": [
+        "AI",
+        "IT"
+      ],
+      "date": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "id": "8139611757024873534",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "source": "The Verge AI",
@@ -24,7 +55,7 @@
       "date": "2026-12-24T18:00:00+00:00"
     },
     {
-      "id": "8809161053251911756",
+      "id": "5219960480907968936",
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "source": "Dark Reading",
@@ -35,7 +66,7 @@
       "date": "2026-12-24T14:30:00+00:00"
     },
     {
-      "id": "1481038866406803244",
+      "id": "8586947291599535301",
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
       "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
       "source": "Dark Reading",
@@ -47,7 +78,7 @@
       "date": "2026-12-24T14:00:33+00:00"
     },
     {
-      "id": "2797226070078146389",
+      "id": "4622091305221857170",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "source": "The Verge AI",
@@ -58,7 +89,7 @@
       "date": "2026-12-24T13:08:03+00:00"
     },
     {
-      "id": "405687654718343686",
+      "id": "2622859693105656096",
       "title": "Anthropic’s 222 Cryptography Research Results",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
       "source": "Schneier on Security",
@@ -69,7 +100,7 @@
       "date": "2026-12-24T12:07:46+00:00"
     },
     {
-      "id": "2418424034546522937",
+      "id": "8683547908918426932",
       "title": "The night sky is not your server farm",
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "source": "The Verge AI",
@@ -79,7 +110,7 @@
       "date": "2026-12-24T12:00:00+00:00"
     },
     {
-      "id": "4453245524237510503",
+      "id": "3569619999721513061",
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "source": "The Verge AI",
@@ -90,7 +121,7 @@
       "date": "2026-12-24T10:50:37+00:00"
     },
     {
-      "id": "2258428150723642492",
+      "id": "1568017547254228663",
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Tech Review",
@@ -101,7 +132,7 @@
       "date": "2026-12-24T10:00:00+00:00"
     },
     {
-      "id": "6591222702001805521",
+      "id": "4003665215225802442",
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "source": "Dark Reading",
@@ -113,7 +144,7 @@
       "date": "2026-12-23T22:51:14+00:00"
     },
     {
-      "id": "2233636972940923357",
+      "id": "5268163486893105819",
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
       "source": "Dark Reading",
@@ -125,7 +156,7 @@
       "date": "2026-12-23T20:00:16+00:00"
     },
     {
-      "id": "2169893962732789664",
+      "id": "7391700964467457026",
       "title": "Healthcare Gets New AI-Focused Playbooks",
       "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
       "source": "Dark Reading",
@@ -138,7 +169,7 @@
       "date": "2026-12-23T18:49:38+00:00"
     },
     {
-      "id": "6086565411990169820",
+      "id": "4743646628480645837",
       "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
       "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
       "source": "Dark Reading",
@@ -150,7 +181,7 @@
       "date": "2026-12-23T17:05:31+00:00"
     },
     {
-      "id": "1613393128681211353",
+      "id": "1259403385875898697",
       "title": "The problem with crop-based jet fuel",
       "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
       "source": "MIT Tech Review",
@@ -161,7 +192,7 @@
       "date": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "4321916135703496506",
+      "id": "8140435269090155565",
       "title": "See the data behind our investigation of deaths at the border",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "source": "MIT Tech Review",
@@ -171,7 +202,7 @@
       "date": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "9103624636640480534",
+      "id": "5433607184724854827",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "source": "MIT Tech Review",
@@ -182,7 +213,7 @@
       "date": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "351507234823895855",
+      "id": "3145781142675100501",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "source": "The Verge AI",
@@ -193,7 +224,7 @@
       "date": "2026-12-23T16:07:21+00:00"
     },
     {
-      "id": "7656022953053136609",
+      "id": "4117093319651825253",
       "title": "Claude is refusing to do a ton of math now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "source": "The Verge AI",
@@ -204,7 +235,7 @@
       "date": "2026-12-23T15:13:22+00:00"
     },
     {
-      "id": "920985932625616867",
+      "id": "1041115565821144336",
       "title": "Friend’s AI pendant is now $999 per month",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "source": "The Verge AI",
@@ -215,7 +246,7 @@
       "date": "2026-12-23T14:03:21+00:00"
     },
     {
-      "id": "7186016835891854894",
+      "id": "2910975157846321722",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "source": "MIT Tech Review",
@@ -226,7 +257,7 @@
       "date": "2026-12-23T13:10:00+00:00"
     },
     {
-      "id": "6751712961906582196",
+      "id": "8079641106525190783",
       "title": "Meta is glasslighting me on smart glasses privacy",
       "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
       "source": "The Verge AI",
@@ -238,7 +269,7 @@
       "date": "2026-12-23T12:30:00+00:00"
     },
     {
-      "id": "3746305380650246351",
+      "id": "8622512765588437052",
       "title": "Anthropic’s Offer to Fund Biology Research",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "source": "Schneier on Security",
@@ -250,7 +281,7 @@
       "date": "2026-12-23T12:01:00+00:00"
     },
     {
-      "id": "5107919316440459525",
+      "id": "521435676242185816",
       "title": "No human in the loop",
       "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
       "source": "The Verge AI",
@@ -261,18 +292,7 @@
       "date": "2026-12-23T12:00:00+00:00"
     },
     {
-      "id": "2609612347280435574",
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source": "The Verge AI",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-23T10:39:56+00:00"
-    },
-    {
-      "id": "9007280183833210989",
+      "id": "1010499050073937461",
       "title": "This astrophysicist’s techniques could reveal the very first stars",
       "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
       "source": "MIT Tech Review",
@@ -282,7 +302,7 @@
       "date": "2026-12-23T10:00:00+00:00"
     },
     {
-      "id": "3027270824937642319",
+      "id": "8058911497964171006",
       "title": "2026: The year in charts—UK edition",
       "url": "https://www.mckinsey.com/uk/our-insights/2026-the-year-in-charts-uk-edition",
       "source": "McKinsey",
@@ -293,7 +313,7 @@
       "date": "2026-12-23T00:00:00+00:00"
     },
     {
-      "id": "3868502683489799627",
+      "id": "5560183729054066325",
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
       "source": "Dark Reading",
@@ -303,7 +323,7 @@
       "date": "2026-12-22T22:27:55+00:00"
     },
     {
-      "id": "4285165396109271610",
+      "id": "941153508643769631",
       "title": "Identity Security 2027: Four Predictions and Recommendations",
       "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
       "source": "Dark Reading",
@@ -315,7 +335,7 @@
       "date": "2026-12-22T21:30:16+00:00"
     },
     {
-      "id": "3384502566999373538",
+      "id": "6263817003636922518",
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
       "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
       "source": "Dark Reading",
@@ -326,7 +346,7 @@
       "date": "2026-12-22T19:22:06+00:00"
     },
     {
-      "id": "313286441530984021",
+      "id": "323982656524815852",
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
       "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "source": "MIT Tech Review",
@@ -337,7 +357,7 @@
       "date": "2026-12-22T13:10:00+00:00"
     },
     {
-      "id": "3673845292619910718",
+      "id": "8583635406278073623",
       "title": "AI in science: 5 existential questions, answered",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "source": "MIT Tech Review",
@@ -348,7 +368,7 @@
       "date": "2026-12-22T10:00:00+00:00"
     },
     {
-      "id": "1516023924000458838",
+      "id": "6885719030059755982",
       "title": "MIT Technology Review’s most popular stories of 2026",
       "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
       "source": "MIT Tech Review",
@@ -358,7 +378,7 @@
       "date": "2026-12-22T10:00:00+00:00"
     },
     {
-      "id": "3204145994315039179",
+      "id": "4807352295886584163",
       "title": "What is attack surface management (ASM)?",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
       "source": "ESET Blog",
@@ -370,7 +390,7 @@
       "date": "2026-12-22T09:51:35+00:00"
     },
     {
-      "id": "7703436271468206440",
+      "id": "5055056700668763774",
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "source": "Dark Reading",
@@ -381,7 +401,7 @@
       "date": "2026-12-21T23:18:38+00:00"
     },
     {
-      "id": "6985617408362530642",
+      "id": "1319285767386922366",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
@@ -393,7 +413,7 @@
       "date": "2026-12-21T23:05:56+00:00"
     },
     {
-      "id": "4675904436709880059",
+      "id": "6591747930296075619",
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "source": "Dark Reading",
@@ -403,7 +423,7 @@
       "date": "2026-12-21T21:48:37+00:00"
     },
     {
-      "id": "7862675257411634379",
+      "id": "1293716113366340152",
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
       "source": "Dark Reading",
@@ -415,18 +435,7 @@
       "date": "2026-12-21T19:31:58+00:00"
     },
     {
-      "id": "6777523057205488685",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Tech Review",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-21T19:26:41+00:00"
-    },
-    {
-      "id": "174682563251657770",
+      "id": "5943710013188719190",
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
       "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
       "source": "Dark Reading",
@@ -438,7 +447,7 @@
       "date": "2026-12-21T15:27:39+00:00"
     },
     {
-      "id": "791393510407388530",
+      "id": "3815622841547848990",
       "title": "AI, quantum computers and your encryption: What changed and what to do now",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
       "source": "ESET Blog",
@@ -450,7 +459,7 @@
       "date": "2026-12-21T15:07:49+00:00"
     },
     {
-      "id": "7839419514469438250",
+      "id": "8589400143398614377",
       "title": "America's Cybersecurity Wake-Up Call",
       "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
       "source": "Dark Reading",
@@ -461,7 +470,7 @@
       "date": "2026-12-21T14:00:24+00:00"
     },
     {
-      "id": "6601443465092133749",
+      "id": "4560707459053548677",
       "title": "Meta Spies on Muse Conversations",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "source": "Schneier on Security",
@@ -472,7 +481,7 @@
       "date": "2026-12-21T12:02:10+00:00"
     },
     {
-      "id": "3940790178289673794",
+      "id": "624056054674704524",
       "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
       "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
       "source": "Dark Reading",
@@ -485,7 +494,7 @@
       "date": "2026-12-21T11:30:35+00:00"
     },
     {
-      "id": "7279495516281682253",
+      "id": "5073300333844633962",
       "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
       "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
       "source": "Dark Reading",
@@ -497,7 +506,7 @@
       "date": "2026-12-21T11:14:11+00:00"
     },
     {
-      "id": "6407646634568899071",
+      "id": "7315096203573525507",
       "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
       "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
       "source": "Dark Reading",
@@ -509,7 +518,7 @@
       "date": "2026-12-21T11:05:15+00:00"
     },
     {
-      "id": "634387630947607625",
+      "id": "1141927421928493437",
       "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
       "source": "ESET Blog",
@@ -520,7 +529,7 @@
       "date": "2026-12-21T10:00:00+00:00"
     },
     {
-      "id": "392267481992223730",
+      "id": "5300175614769492567",
       "title": "Friday Squid Blogging: Two Hours of Squid",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
       "source": "Schneier on Security",
@@ -531,7 +540,7 @@
       "date": "2026-12-18T22:03:46+00:00"
     },
     {
-      "id": "4556804413549051318",
+      "id": "874860581497060488",
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
       "source": "Dark Reading",
@@ -543,7 +552,7 @@
       "date": "2026-12-18T21:36:22+00:00"
     },
     {
-      "id": "3730418157308327770",
+      "id": "3621558856496338536",
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
       "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
       "source": "Dark Reading",
@@ -554,7 +563,7 @@
       "date": "2026-12-18T20:11:56+00:00"
     },
     {
-      "id": "3221869213583506577",
+      "id": "4300287654770921713",
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "source": "Dark Reading",
@@ -567,7 +576,7 @@
       "date": "2026-12-18T18:38:26+00:00"
     },
     {
-      "id": "8244364997390773681",
+      "id": "2438714525629988419",
       "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
       "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
       "source": "Dark Reading",
@@ -577,7 +586,7 @@
       "date": "2026-12-18T15:00:00+00:00"
     },
     {
-      "id": "1505608743614326693",
+      "id": "1865236663784638107",
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
       "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
       "source": "Dark Reading",
@@ -589,7 +598,7 @@
       "date": "2026-12-18T14:00:00+00:00"
     },
     {
-      "id": "5034759685548226793",
+      "id": "8798421318787602703",
       "title": "AI Used to Recover Shredded Documents",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "source": "Schneier on Security",
@@ -600,7 +609,7 @@
       "date": "2026-12-18T12:01:55+00:00"
     },
     {
-      "id": "7031730912808173267",
+      "id": "2408533098526287119",
       "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
       "source": "ESET Blog",
@@ -611,7 +620,7 @@
       "date": "2026-12-18T10:30:30+00:00"
     },
     {
-      "id": "1073948288391497488",
+      "id": "268714787999550651",
       "title": "Vibe coding: When AI code works but isn’t secure",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
       "source": "ESET Blog",
@@ -622,7 +631,7 @@
       "date": "2026-12-18T10:00:00+00:00"
     },
     {
-      "id": "2436933286701095317",
+      "id": "6856884785047121552",
       "title": "Leading change at a legacy institution: Lessons from the World Bank",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
       "source": "McKinsey",
@@ -632,7 +641,7 @@
       "date": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "4784701810432845799",
+      "id": "8641441601304097807",
       "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
       "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
       "source": "McKinsey",
@@ -643,7 +652,7 @@
       "date": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "3040335354342869723",
+      "id": "762394376838198958",
       "title": "Economic conditions outlook, 2026",
       "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
       "source": "McKinsey",
@@ -653,7 +662,7 @@
       "date": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "1828390575298174782",
+      "id": "7671901535748580711",
       "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
       "source": "Dark Reading",
@@ -663,7 +672,7 @@
       "date": "2026-12-17T22:55:02+00:00"
     },
     {
-      "id": "695565062021938558",
+      "id": "1045058139745814758",
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
       "source": "Dark Reading",
@@ -674,7 +683,7 @@
       "date": "2026-12-17T22:35:32+00:00"
     },
     {
-      "id": "5165705021833835155",
+      "id": "7963767383393017744",
       "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
       "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
       "source": "Dark Reading",
@@ -686,7 +695,7 @@
       "date": "2026-12-17T21:30:07+00:00"
     },
     {
-      "id": "3201904890861879239",
+      "id": "4737908270505092357",
       "title": "New Cryptanalytic Results Against ECC",
       "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
       "source": "Schneier on Security",
@@ -698,7 +707,7 @@
       "date": "2026-12-17T12:06:30+00:00"
     },
     {
-      "id": "6104071821081018734",
+      "id": "3689171838333178387",
       "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
       "url": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
       "source": "ESET Blog",
@@ -710,7 +719,7 @@
       "date": "2026-12-17T09:45:00+00:00"
     },
     {
-      "id": "8913640959501700941",
+      "id": "4573720330584442137",
       "title": "What to do if your email is hacked",
       "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
       "source": "ESET Blog",
@@ -721,7 +730,7 @@
       "date": "2026-12-17T08:00:00+00:00"
     },
     {
-      "id": "8568964579532832442",
+      "id": "7685686538462788096",
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "source": "Dark Reading",
@@ -733,7 +742,7 @@
       "date": "2026-12-17T06:00:00+00:00"
     },
     {
-      "id": "3644830445998706426",
+      "id": "3424952740036577627",
       "title": "Pricing to win in corporate and commercial banking",
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
       "source": "McKinsey",
@@ -745,7 +754,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "2879688598264505302",
+      "id": "2681389479829082208",
       "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
       "source": "McKinsey",
@@ -755,7 +764,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "5753852276294730749",
+      "id": "2288794237362757364",
       "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
       "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
       "source": "McKinsey",
@@ -766,7 +775,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "5979975209692372354",
+      "id": "7483031445797750929",
       "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
       "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
       "source": "McKinsey",
@@ -776,7 +785,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "1483397704376983374",
+      "id": "3116765795689318152",
       "title": "Beyond backup: The new economics of battery storage at AI data centers",
       "url": "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers",
       "source": "McKinsey",
@@ -787,7 +796,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "4164283299180021314",
+      "id": "4404635980051218695",
       "title": "From muscle to momentum: The velocity premium in synergy realization",
       "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
       "source": "McKinsey",
@@ -798,7 +807,7 @@
       "date": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "220324771687497982",
+      "id": "2517746130556653746",
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
       "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
       "source": "Dark Reading",
@@ -810,7 +819,7 @@
       "date": "2026-12-16T22:23:17+00:00"
     },
     {
-      "id": "3074100495599495330",
+      "id": "4582777641145981092",
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
       "source": "Dark Reading",
@@ -821,7 +830,7 @@
       "date": "2026-12-16T20:38:20+00:00"
     },
     {
-      "id": "8522225679782011205",
+      "id": "4753465490865234556",
       "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
       "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
       "source": "ESET Blog",
@@ -831,7 +840,7 @@
       "date": "2026-12-16T18:51:30+00:00"
     },
     {
-      "id": "8352772673589350555",
+      "id": "6939380604846221545",
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
       "source": "Dark Reading",
@@ -844,7 +853,7 @@
       "date": "2026-12-16T15:48:55+00:00"
     },
     {
-      "id": "8801677874479621498",
+      "id": "6754002917486537040",
       "title": "Hacking the Law",
       "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
       "source": "Schneier on Security",
@@ -857,7 +866,7 @@
       "date": "2026-12-16T12:02:57+00:00"
     },
     {
-      "id": "8782278350828221639",
+      "id": "5627762946993298731",
       "title": "RandReaper: UEFI wiper targets an Israeli company",
       "url": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
       "source": "ESET Blog",
@@ -868,7 +877,7 @@
       "date": "2026-12-16T06:55:00+00:00"
     },
     {
-      "id": "5484989713958304173",
+      "id": "6656220326523840442",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
@@ -881,7 +890,7 @@
       "date": "2026-12-16T03:00:29+00:00"
     },
     {
-      "id": "6092576731929505682",
+      "id": "5701689881412282819",
       "title": "Agents need master data management, and it needs them",
       "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
       "source": "McKinsey",
@@ -893,7 +902,17 @@
       "date": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "7242439698358780020",
+      "id": "7795106864892914183",
+      "title": "The future of US consumer credit cards: Competing beyond the rewards race",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+      "source": "McKinsey",
+      "topics": [
+        "IT"
+      ],
+      "date": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "8673438841636068229",
       "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "source": "McKinsey",
@@ -905,17 +924,7 @@
       "date": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "8530016659533320736",
-      "title": "The future of US consumer credit cards: Competing beyond the rewards race",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
-      "source": "McKinsey",
-      "topics": [
-        "IT"
-      ],
-      "date": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "id": "5146468542369676373",
+      "id": "1389636660190240096",
       "title": "AI Recovers Typing from Audio",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
       "source": "Schneier on Security",
@@ -926,7 +935,7 @@
       "date": "2026-12-15T12:03:49+00:00"
     },
     {
-      "id": "531267632122545282",
+      "id": "3418282225494192392",
       "title": "AI in the Australian for-purpose sector: How to pilot safely",
       "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
       "source": "McKinsey",
@@ -936,18 +945,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "2408797339700617024",
-      "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
-      "url": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
-      "source": "McKinsey",
-      "topics": [
-        "금융(국제)",
-        "IT"
-      ],
-      "date": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "id": "8002784097809355846",
+      "id": "5554109551683367409",
       "title": "McKinsey Global Institute: 2026 in charts",
       "url": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
       "source": "McKinsey",
@@ -958,7 +956,18 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "5252881085160669163",
+      "id": "6659883571780281048",
+      "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
+      "url": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
+      "source": "McKinsey",
+      "topics": [
+        "금융(국제)",
+        "IT"
+      ],
+      "date": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "id": "1977265301714758549",
       "title": "The trust imperative: Getting AI-era financial metrics right",
       "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
       "source": "McKinsey",
@@ -969,7 +978,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "4121747468749874842",
+      "id": "7565069812298033745",
       "title": "Rethinking work for the AI era: A conversation with UKG’s Prakash Kota",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
       "source": "McKinsey",
@@ -981,7 +990,7 @@
       "date": "2026-12-15T00:00:00+00:00"
     },
     {
-      "id": "4408202942204971276",
+      "id": "986465223433254579",
       "title": "Upcoming Speaking Engagements",
       "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
       "source": "Schneier on Security",
@@ -991,18 +1000,7 @@
       "date": "2026-12-14T17:09:37+00:00"
     },
     {
-      "id": "2663080351483555243",
-      "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "source": "Schneier on Security",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-14T12:04:40+00:00"
-    },
-    {
-      "id": "4956616690702540664",
+      "id": "4923520237419465906",
       "title": "How to protect company data when interacting with AI",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/",
       "source": "ESET Blog",
@@ -1013,7 +1011,7 @@
       "date": "2026-12-14T10:00:00+00:00"
     },
     {
-      "id": "7406291096880807887",
+      "id": "2121981436509926546",
       "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
       "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
       "source": "McKinsey",
@@ -1024,7 +1022,17 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "4492582027801399252",
+      "id": "1481088160882515471",
+      "title": "A new way to forecast and shape the future",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
+      "source": "McKinsey",
+      "topics": [
+        "AI"
+      ],
+      "date": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "1229366432372580938",
       "title": "How Visma is building a software business for the AI era",
       "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
       "source": "McKinsey",
@@ -1036,17 +1044,7 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "1142375665772199905",
-      "title": "A new way to forecast and shape the future",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
-      "source": "McKinsey",
-      "topics": [
-        "AI"
-      ],
-      "date": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "1462711860602129424",
+      "id": "4529348952525433622",
       "title": "High five: Scrolling through 2026",
       "url": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026",
       "source": "McKinsey",
@@ -1058,7 +1056,7 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "7156490209351861376",
+      "id": "2689878923366570343",
       "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
       "url": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
       "source": "McKinsey",
@@ -1068,7 +1066,7 @@
       "date": "2026-12-14T00:00:00+00:00"
     },
     {
-      "id": "5774176862498696436",
+      "id": "506465727218949323",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "source": "Krebs on Security",
@@ -1079,7 +1077,7 @@
       "date": "2026-12-11T13:07:34+00:00"
     },
     {
-      "id": "1174358157265443862",
+      "id": "4645239482189197906",
       "title": "NemesIIS exploitation: A view from ESET MDR",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/",
       "source": "ESET Blog",
@@ -1090,7 +1088,7 @@
       "date": "2026-12-11T11:50:21+00:00"
     },
     {
-      "id": "7722592075082903817",
+      "id": "2118185486811264556",
       "title": "SMBs want expert cybersecurity support without giving up control",
       "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/",
       "source": "ESET Blog",
@@ -1101,7 +1099,7 @@
       "date": "2026-12-11T10:05:00+00:00"
     },
     {
-      "id": "4218869527426717666",
+      "id": "664679889194205830",
       "title": "What is data security? Definition, principles and best practices",
       "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/",
       "source": "ESET Blog",
@@ -1112,7 +1110,7 @@
       "date": "2026-12-11T10:00:00+00:00"
     },
     {
-      "id": "4120041082119168198",
+      "id": "4541756826895227973",
       "title": "The more AI can do, the more purpose matters",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
       "source": "McKinsey",
@@ -1124,7 +1122,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "7850863183076342476",
+      "id": "6413529324695714014",
       "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
       "source": "McKinsey",
@@ -1135,7 +1133,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "6395962743859005801",
+      "id": "7665272032665607035",
       "title": "Scaling agentic AI across the healthcare revenue cycle",
       "url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
       "source": "McKinsey",
@@ -1146,7 +1144,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "6102074654840801616",
+      "id": "7385490513374613897",
       "title": "Supply chain resilience in a semiconductor-powered world",
       "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
       "source": "McKinsey",
@@ -1157,7 +1155,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "5491515477249375007",
+      "id": "1434642104894799870",
       "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
       "source": "McKinsey",
@@ -1168,7 +1166,7 @@
       "date": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "2543193073596481045",
+      "id": "1863674928216595301",
       "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
       "url": "https://www.eset.com/blog/en/research/predictions-2027/",
       "source": "ESET Blog",
@@ -1180,7 +1178,7 @@
       "date": "2026-12-10T13:37:53+00:00"
     },
     {
-      "id": "6923025083978738516",
+      "id": "8770919515579926039",
       "title": "Shadow AI: When employees become the IT department",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
       "source": "ESET Blog",
@@ -1191,7 +1189,7 @@
       "date": "2026-12-10T10:00:00+00:00"
     },
     {
-      "id": "2921307126672005428",
+      "id": "6812427138473331089",
       "title": "Can Macs get viruses? How to tell and what to do",
       "url": "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/",
       "source": "ESET Blog",
@@ -1202,18 +1200,7 @@
       "date": "2026-12-10T08:00:00+00:00"
     },
     {
-      "id": "3479788495752572391",
-      "title": "Business value and disruption from AI",
-      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
-      "source": "McKinsey",
-      "topics": [
-        "AI",
-        "IT"
-      ],
-      "date": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "2163981843071476986",
+      "id": "8280391391386685640",
       "title": "The future of marketing: Unlocking enterprise growth with AI",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
       "source": "McKinsey",
@@ -1225,7 +1212,18 @@
       "date": "2026-12-10T00:00:00+00:00"
     },
     {
-      "id": "8606843219005931055",
+      "id": "2840243158459679286",
+      "title": "Business value and disruption from AI",
+      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+      "source": "McKinsey",
+      "topics": [
+        "AI",
+        "IT"
+      ],
+      "date": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "919148025309531120",
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
@@ -1237,7 +1235,7 @@
       "date": "2026-12-09T00:42:14+00:00"
     },
     {
-      "id": "1849756078614291458",
+      "id": "1300075474406489851",
       "title": "In the crosshairs: How to secure cloud workloads",
       "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/",
       "source": "ESET Blog",
@@ -1249,7 +1247,7 @@
       "date": "2026-12-07T10:00:00+00:00"
     },
     {
-      "id": "7860394686114380573",
+      "id": "2288734509937856605",
       "title": "European cyber sovereignty takes a practical step forward via a digital procurement mechanism",
       "url": "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/",
       "source": "ESET Blog",
@@ -1260,7 +1258,7 @@
       "date": "2026-12-03T10:00:00+00:00"
     },
     {
-      "id": "1322419501221032505",
+      "id": "2208905868113320486",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
@@ -1272,7 +1270,7 @@
       "date": "2026-12-02T15:17:48+00:00"
     },
     {
-      "id": "5625053899603570318",
+      "id": "9061276422832044615",
       "title": "Your supplier was breached. Now what?",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/",
       "source": "ESET Blog",
@@ -1282,7 +1280,7 @@
       "date": "2026-12-02T10:00:00+00:00"
     },
     {
-      "id": "1693014740376951769",
+      "id": "7797409534332540271",
       "title": "Silent takeover: New Android malware secretly streams screens",
       "url": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
       "source": "ESET Blog",
@@ -1293,7 +1291,7 @@
       "date": "2026-12-01T09:58:09+00:00"
     },
     {
-      "id": "3682040440899122658",
+      "id": "3103787355239643744",
       "title": "This month in security with Tony Anscombe – November 2026 edition",
       "url": "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/",
       "source": "ESET Blog",
@@ -1305,7 +1303,7 @@
       "date": "2026-11-30T15:19:52+00:00"
     },
     {
-      "id": "3011519522671659872",
+      "id": "771253362873533134",
       "title": "What is cloud security? Definition, risks, and best practices",
       "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/",
       "source": "ESET Blog",
@@ -1316,7 +1314,7 @@
       "date": "2026-11-27T10:00:00+00:00"
     },
     {
-      "id": "810530087810128760",
+      "id": "871056902856832999",
       "title": "Do you need a SIEM? How to evaluate it for your organization",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/",
       "source": "ESET Blog",
@@ -1327,7 +1325,7 @@
       "date": "2026-11-25T10:00:00+00:00"
     },
     {
-      "id": "6650708199295449098",
+      "id": "115660914852670792",
       "title": "What is SIEM and how does it work?",
       "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/",
       "source": "ESET Blog",
@@ -1338,7 +1336,7 @@
       "date": "2026-11-25T10:00:00+00:00"
     },
     {
-      "id": "4728444738119393650",
+      "id": "5294602041061327895",
       "title": "Four Habits of Tech-Savvy Leaders",
       "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
       "source": "MIT Sloan",
@@ -1350,7 +1348,7 @@
       "date": "2026-11-24T12:00:48+00:00"
     },
     {
-      "id": "2903805466357015919",
+      "id": "3596922581260826298",
       "title": "The Trouble With Continuous Personal Growth",
       "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
       "source": "MIT Sloan",
@@ -1361,7 +1359,7 @@
       "date": "2026-11-23T12:00:07+00:00"
     },
     {
-      "id": "4704164588904925959",
+      "id": "1830928973630367125",
       "title": "Five myths about MSP cyber resilience (and the truth behind them)",
       "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/",
       "source": "ESET Blog",
@@ -1371,7 +1369,7 @@
       "date": "2026-11-23T10:00:00+00:00"
     },
     {
-      "id": "8487187647856969049",
+      "id": "4224733443938273753",
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
       "source": "Krebs on Security",
@@ -1383,7 +1381,7 @@
       "date": "2026-11-21T00:36:39+00:00"
     },
     {
-      "id": "3904277966490341196",
+      "id": "5809126790958721298",
       "title": "Is eBay safe? Common eBay scams to look out for",
       "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/",
       "source": "ESET Blog",
@@ -1393,7 +1391,7 @@
       "date": "2026-11-19T08:00:00+00:00"
     },
     {
-      "id": "2889152098691808990",
+      "id": "6746949207121061915",
       "title": "My IoT devices are no longer supported – is my smart home safe?",
       "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/",
       "source": "ESET Blog",
@@ -1404,7 +1402,7 @@
       "date": "2026-11-19T08:00:00+00:00"
     },
     {
-      "id": "3089549345964733317",
+      "id": "3769476547800604320",
       "title": "ESET builds on the Windows endpoint security platform to advance endpoint resilience",
       "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/",
       "source": "ESET Blog",
@@ -1415,7 +1413,7 @@
       "date": "2026-11-18T14:27:59+00:00"
     },
     {
-      "id": "3408569572458147953",
+      "id": "3629632835454814347",
       "title": "Who was that trying to phone me just now? How one-ring phone scams work",
       "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/",
       "source": "ESET Blog",
@@ -1425,7 +1423,7 @@
       "date": "2026-11-18T10:00:00+00:00"
     },
     {
-      "id": "7814126686182206228",
+      "id": "1186917605317002582",
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
       "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
       "source": "Krebs on Security",
@@ -1437,7 +1435,7 @@
       "date": "2026-11-18T02:52:04+00:00"
     },
     {
-      "id": "1285684250438523385",
+      "id": "1179577175290025356",
       "title": "Designing Customization Journeys to Build More Valuable Customer Relationships",
       "url": "https://sloanreview.mit.edu/article/designing-customization-journeys-to-build-more-valuable-customer-relationships/",
       "source": "MIT Sloan",
@@ -1448,7 +1446,7 @@
       "date": "2026-11-17T12:00:16+00:00"
     },
     {
-      "id": "1727463065950269882",
+      "id": "3850824590047011548",
       "title": "AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/",
       "source": "ESET Blog",
@@ -1460,7 +1458,7 @@
       "date": "2026-11-16T13:35:13+00:00"
     },
     {
-      "id": "8424433351158432637",
+      "id": "8094965398614026433",
       "title": "The Silent Eldercare Crisis: How Leaders Can Help",
       "url": "https://sloanreview.mit.edu/article/the-silent-eldercare-crisis-how-leaders-can-help/",
       "source": "MIT Sloan",
@@ -1470,7 +1468,7 @@
       "date": "2026-11-16T12:46:23+00:00"
     },
     {
-      "id": "5683882263096221127",
+      "id": "8408955656087181914",
       "title": "Lessons From Tech’s Diversity Disclosures",
       "url": "https://sloanreview.mit.edu/article/lessons-from-techs-diversity-disclosures/",
       "source": "MIT Sloan",
@@ -1481,7 +1479,7 @@
       "date": "2026-11-12T12:00:12+00:00"
     },
     {
-      "id": "5408682250777183411",
+      "id": "3512778965667330614",
       "title": "Who Runs the Ransomware Group Qilin?",
       "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
       "source": "Krebs on Security",
@@ -1494,7 +1492,7 @@
       "date": "2026-11-11T18:06:01+00:00"
     },
     {
-      "id": "7969894747582696723",
+      "id": "2287535497633517010",
       "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "source": "Krebs on Security",
@@ -1505,7 +1503,7 @@
       "date": "2026-11-10T21:55:03+00:00"
     },
     {
-      "id": "8780319969549230088",
+      "id": "4492751970524516139",
       "title": "Do More With Sustainability Data",
       "url": "https://sloanreview.mit.edu/article/do-more-with-sustainability-data/",
       "source": "MIT Sloan",
@@ -1517,7 +1515,7 @@
       "date": "2026-11-09T12:00:41+00:00"
     },
     {
-      "id": "3324039032479988896",
+      "id": "989426589405272771",
       "title": "Want to Rent an Internet Address at the White House?",
       "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
       "source": "Krebs on Security",
@@ -1529,7 +1527,7 @@
       "date": "2026-11-05T04:36:17+00:00"
     },
     {
-      "id": "3746079300450646185",
+      "id": "2292944798045170780",
       "title": "When Cultures Collide in Crisis",
       "url": "https://sloanreview.mit.edu/article/when-cultures-collide-in-crisis/",
       "source": "MIT Sloan",
@@ -1541,7 +1539,7 @@
       "date": "2026-11-04T12:00:49+00:00"
     },
     {
-      "id": "255378372635652653",
+      "id": "1874973189014774338",
       "title": "The AI Governance Paradox",
       "url": "https://sloanreview.mit.edu/article/the-ai-governance-paradox/",
       "source": "MIT Sloan",
@@ -1553,7 +1551,7 @@
       "date": "2026-11-02T12:00:13+00:00"
     },
     {
-      "id": "8725630776883497904",
+      "id": "2854992810938375733",
       "title": "AI Is Thriving at Capital One",
       "url": "https://sloanreview.mit.edu/article/ai-is-thriving-at-capital-one/",
       "source": "MIT Sloan",
@@ -1565,7 +1563,7 @@
       "date": "2026-10-28T11:00:15+00:00"
     },
     {
-      "id": "1987127481494483259",
+      "id": "1238553761595540231",
       "title": "What Interruptions Say About Your Organizational Culture",
       "url": "https://sloanreview.mit.edu/article/what-interruptions-say-about-your-organizational-culture/",
       "source": "MIT Sloan",
@@ -1576,7 +1574,7 @@
       "date": "2026-10-27T11:00:35+00:00"
     },
     {
-      "id": "3234879903230058822",
+      "id": "4909007755599939773",
       "title": "Is HR Tech Undermining Your Strategy?",
       "url": "https://sloanreview.mit.edu/article/is-hr-tech-undermining-your-strategy/",
       "source": "MIT Sloan",
@@ -1588,7 +1586,7 @@
       "date": "2026-10-26T11:00:29+00:00"
     },
     {
-      "id": "7261519664779366556",
+      "id": "4532823078744317026",
       "title": "The Hidden Upside of Tech Challenges",
       "url": "https://sloanreview.mit.edu/article/the-hidden-upside-of-tech-challenges/",
       "source": "MIT Sloan",
@@ -1598,7 +1596,7 @@
       "date": "2026-10-21T11:00:48+00:00"
     },
     {
-      "id": "4345671870826161221",
+      "id": "2017397033268994588",
       "title": "Why Data Modeling Is Not Enough",
       "url": "https://sloanreview.mit.edu/article/why-data-modeling-is-not-enough/",
       "source": "MIT Sloan",
@@ -1610,7 +1608,7 @@
       "date": "2026-10-19T11:00:59+00:00"
     },
     {
-      "id": "6083464492473953568",
+      "id": "6205870915164030560",
       "title": "The Defining Challenge of Responsible AI Is Designing Systems That Preserve Human Judgment When and Where It Counts",
       "url": "https://sloanreview.mit.edu/article/the-defining-challenge-of-responsible-ai-is-designing-systems-that-preserve-human-judgment-when-and-where-it-counts/",
       "source": "MIT Sloan",
@@ -1622,7 +1620,7 @@
       "date": "2026-10-15T11:00:55+00:00"
     },
     {
-      "id": "8534373266711239579",
+      "id": "8440088205184243948",
       "title": "Why Every High-Performing Leader Needs a Pacer",
       "url": "https://sloanreview.mit.edu/article/why-every-high-performing-leader-needs-a-pacer/",
       "source": "MIT Sloan",
@@ -1633,7 +1631,7 @@
       "date": "2026-10-14T11:00:33+00:00"
     },
     {
-      "id": "985822617946742089",
+      "id": "8544464976854618200",
       "title": "The New Rules of Brand Visibility in AI Search",
       "url": "https://sloanreview.mit.edu/article/the-new-rules-of-brand-visibility-in-ai-search/",
       "source": "MIT Sloan",
@@ -1646,7 +1644,7 @@
       "date": "2026-10-13T11:00:34+00:00"
     },
     {
-      "id": "4583878320995100535",
+      "id": "8235492159229269542",
       "title": "When Compliance Workarounds Backfire",
       "url": "https://sloanreview.mit.edu/article/when-compliance-workarounds-backfire/",
       "source": "MIT Sloan",
@@ -1660,7 +1658,7 @@
       "date": "2026-10-07T11:00:04+00:00"
     },
     {
-      "id": "3842221554662086046",
+      "id": "6080212617799271137",
       "title": "The Real Reasons Why Digital Projects Fail",
       "url": "https://sloanreview.mit.edu/article/the-real-reasons-why-digital-projects-fail/",
       "source": "MIT Sloan",
@@ -1672,7 +1670,7 @@
       "date": "2026-10-06T11:00:14+00:00"
     },
     {
-      "id": "3183270968121410251",
+      "id": "3463575026995231632",
       "title": "Rehearsal Intelligence: Using Digital Twins for Crisis Readiness",
       "url": "https://sloanreview.mit.edu/article/rehearsal-intelligence-using-digital-twins-for-crisis-readiness/",
       "source": "MIT Sloan",
@@ -1684,7 +1682,7 @@
       "date": "2026-10-05T11:00:22+00:00"
     },
     {
-      "id": "5511695723352739289",
+      "id": "5572504658603982559",
       "title": "Turn Energy Efficiency Into Strategic Advantage",
       "url": "https://sloanreview.mit.edu/article/turn-energy-efficiency-into-strategic-advantage/",
       "source": "MIT Sloan",
